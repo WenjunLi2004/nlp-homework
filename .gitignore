@@ -1,0 +1,15 @@
+# 虚拟环境与字节码
+.venv/
+__pycache__/
+*.py[cod]
+
+# 大文件：句向量缓存与微调权重，由代码按需重建
+outputs/cache/
+
+# 系统与编辑器
+.DS_Store
+*.bak
+~$*.docx
+outputs/pdf/
+archives/
+runs/

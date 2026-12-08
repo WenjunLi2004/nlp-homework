@@ -1,0 +1,12 @@
+# 对话问答回避检测与跨场景迁移分析 —— 运行环境快照
+# Python 3.13.15 / macOS 26.0 (Apple Silicon, arm64)
+accelerate==1.14.0
+datasets==5.0.1
+matplotlib==3.11.1
+numpy==2.3.5
+pandas==3.0.5
+scikit-learn==1.9.0
+seaborn==0.13.2
+sentence-transformers==6.0.1
+torch==2.14.0
+transformers==5.16.1
