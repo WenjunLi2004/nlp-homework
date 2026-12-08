@@ -1,0 +1,96 @@
+{
+  "model": "transfer_finetuned",
+  "split": "test",
+  "accuracy": 0.8538961038961039,
+  "macro_precision": 0.8538688593717056,
+  "macro_recall": 0.8539136302294197,
+  "macro_f1": 0.8538822413156923,
+  "weighted_f1": 0.853900724756241,
+  "per_class": {
+    "Entailment": {
+      "precision": 0.8496732026143791,
+      "recall": 0.8552631578947368,
+      "f1": 0.8524590163934426,
+      "support": 152
+    },
+    "Not Entailment": {
+      "precision": 0.8580645161290322,
+      "recall": 0.8525641025641025,
+      "f1": 0.8553054662379421,
+      "support": 156
+    }
+  },
+  "confusion_matrix": [
+    [
+      130,
+      22
+    ],
+    [
+      23,
+      133
+    ]
+  ],
+  "labels": [
+    "Entailment",
+    "Not Entailment"
+  ],
+  "report_text": "                precision    recall  f1-score   support\n\n    Entailment     0.8497    0.8553    0.8525       152\nNot Entailment     0.8581    0.8526    0.8553       156\n\n      accuracy                         0.8539       308\n     macro avg     0.8539    0.8539    0.8539       308\n  weighted avg     0.8539    0.8539    0.8539       308\n",
+  "meta": {
+    "config": {
+      "model_name": "roberta-base",
+      "max_length": 256,
+      "lr": 2e-05,
+      "epochs": 4,
+      "batch_size": 16,
+      "eval_batch_size": 64,
+      "warmup_ratio": 0.1,
+      "weight_decay": 0.01,
+      "max_grad_norm": 1.0,
+      "dropout": 0.1,
+      "patience": 2,
+      "seed": 42,
+      "class_weighted": true,
+      "head_tail": true,
+      "aux_taxonomy": false,
+      "aux_weight": 0.3,
+      "head_ratio": 0.75,
+      "max_question_tokens": 64,
+      "aux_labels": []
+    },
+    "device": "mps",
+    "best_epoch": 4,
+    "best_val_macro_f1": 0.8594,
+    "train_seconds": 680.3,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6209,
+        "val_macro_f1": 0.8188,
+        "val_accuracy": 0.8188,
+        "elapsed_s": 178.7
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4045,
+        "val_macro_f1": 0.8478,
+        "val_accuracy": 0.8478,
+        "elapsed_s": 347.5
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2748,
+        "val_macro_f1": 0.8416,
+        "val_accuracy": 0.842,
+        "elapsed_s": 516.6
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.2074,
+        "val_macro_f1": 0.8594,
+        "val_accuracy": 0.8594,
+        "elapsed_s": 680.0
+      }
+    ],
+    "n_params": 124647170
+  }
+}

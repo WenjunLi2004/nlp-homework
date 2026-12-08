@@ -1,0 +1,41 @@
+{
+  "model": "bert_improved",
+  "seeds": [
+    42,
+    2023,
+    20240101
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "macro_f1": 0.5371033000136404,
+      "accuracy": 0.5876623376623377,
+      "macro_precision": 0.5142629300524036,
+      "macro_recall": 0.5926524571068282,
+      "best_epoch": 4,
+      "train_seconds": 2351.1
+    },
+    {
+      "seed": 2023,
+      "macro_f1": 0.4823061058559898,
+      "accuracy": 0.6331168831168831,
+      "macro_precision": 0.4926726029165054,
+      "macro_recall": 0.5194539881343586,
+      "best_epoch": 1,
+      "train_seconds": 1704.5
+    },
+    {
+      "seed": 20240101,
+      "macro_f1": 0.5189221159100406,
+      "accuracy": 0.5454545454545454,
+      "macro_precision": 0.4982323232323232,
+      "macro_recall": 0.6025686923037191,
+      "best_epoch": 4,
+      "train_seconds": 1968.3
+    }
+  ],
+  "macro_f1_mean": 0.5128,
+  "macro_f1_std": 0.0228,
+  "accuracy_mean": 0.5887,
+  "accuracy_std": 0.0358
+}

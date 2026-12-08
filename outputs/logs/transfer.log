@@ -1,0 +1,15 @@
+[17:52:28] INFO transfer | 零样本推理 耗时 3.51 s
+[17:52:29] INFO transfer | [直接迁移] test Macro-F1=0.3600 Acc=0.5625
+[22:24:59] INFO transfer | === 新一次运行 2026-09-09 22:24:59 ===
+[22:25:04] INFO transfer | === 迁移数据基线：多数类 + TF-IDF + LR（代码零改动）===
+[22:25:10] INFO transfer | === 直接迁移：零样本 ===
+[22:25:21] INFO transfer | 零样本推理 耗时 3.83 s
+[22:25:21] INFO transfer | [直接迁移] test Macro-F1=0.5385 Acc=0.6006
+[22:25:21] INFO transfer | === 适配后训练：同一套微调流程在迁移数据上重训 ===
+[01:36:48] INFO transfer | === 新一次运行 2026-09-10 01:36:48 ===
+[01:36:55] INFO transfer | === 迁移数据基线：多数类 + TF-IDF + LR（代码零改动）===
+[01:37:02] INFO transfer | === 直接迁移：零样本 ===
+[01:37:13] INFO transfer | 零样本推理 耗时 3.62 s
+[01:37:13] INFO transfer | [直接迁移] test Macro-F1=0.5385 Acc=0.6006
+[01:37:13] INFO transfer | === 适配后训练：同一套微调流程在迁移数据上重训 ===
+[01:48:43] INFO transfer | 迁移实验完成

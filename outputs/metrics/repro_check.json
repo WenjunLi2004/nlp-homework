@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "file": "metrics_tfidf_lr_test.json",
+   "identical": true,
+   "macro_f1_first": 0.43478857735768645,
+   "macro_f1_rerun": 0.43478857735768645
+  },
+  {
+   "file": "metrics_sbert_lr_test.json",
+   "identical": true,
+   "macro_f1_first": 0.4859964726631394,
+   "macro_f1_rerun": 0.4859964726631394
+  },
+  {
+   "file": "metrics_majority_test.json",
+   "identical": true,
+   "macro_f1_first": 0.26718547341115434,
+   "macro_f1_rerun": 0.26718547341115434
+  },
+  {
+   "file": "数据划分与标签分布",
+   "identical": true,
+   "final_sizes": {
+    "train": 2710,
+    "val": 646,
+    "test": 308
+   }
+  }
+ ],
+ "all_identical": true
+}

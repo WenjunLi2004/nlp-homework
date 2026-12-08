@@ -1,0 +1,41 @@
+{
+  "model": "bert_base",
+  "seeds": [
+    42,
+    2023,
+    20240101
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "macro_f1": 0.5574547608236281,
+      "accuracy": 0.6201298701298701,
+      "macro_precision": 0.5395598884676335,
+      "macro_recall": 0.5829526247076782,
+      "best_epoch": 4,
+      "train_seconds": 1787.1
+    },
+    {
+      "seed": 2023,
+      "macro_f1": 0.5581196020994147,
+      "accuracy": 0.6623376623376623,
+      "macro_precision": 0.5521101389603705,
+      "macro_recall": 0.570435103205433,
+      "best_epoch": 4,
+      "train_seconds": 1577.4
+    },
+    {
+      "seed": 20240101,
+      "macro_f1": 0.5315563072126318,
+      "accuracy": 0.6396103896103896,
+      "macro_precision": 0.5242053801302439,
+      "macro_recall": 0.5487030971425925,
+      "best_epoch": 4,
+      "train_seconds": 1549.5
+    }
+  ],
+  "macro_f1_mean": 0.549,
+  "macro_f1_std": 0.0124,
+  "accuracy_mean": 0.6407,
+  "accuracy_std": 0.0172
+}

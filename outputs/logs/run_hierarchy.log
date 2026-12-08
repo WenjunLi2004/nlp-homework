@@ -1,0 +1,6 @@
+[22:21:21] INFO run_hierarchy | === 新一次运行 2026-09-19 22:21:21 ===
+[22:22:49] INFO run_hierarchy | === 新一次运行 2026-09-19 22:22:49 ===
+[22:22:53] INFO run_hierarchy | A 扁平三分类（已有）Macro-F1 0.5490±0.0124
+[22:22:53] INFO run_hierarchy | === B 多任务（3 颗种子）===
+[22:56:27] INFO run_hierarchy | B 自洽率 0.4286；自洽子集准确率 0.4545 vs 不自洽 0.7614
+[00:18:50] INFO run_hierarchy | === C 层级解码（3 颗种子）===

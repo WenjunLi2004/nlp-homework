@@ -1,0 +1,22 @@
+[01:49:17] INFO erroranalysis | === 新一次运行 2026-09-10 01:49:17 ===
+[01:49:23] INFO erroranalysis | 已找到模型结果：['majority', 'tfidf_lr', 'sbert_lr', 'bert_base', 'bert_improved']
+[01:49:24] INFO erroranalysis | 测试集中来自训练池已见记者会的样本：118 / 308
+[01:49:24] INFO erroranalysis | 折外预测协议：GroupKFold(by group)
+[01:51:00] INFO erroranalysis | === 新一次运行 2026-09-10 01:51:00 ===
+[01:51:06] INFO erroranalysis | 已找到模型结果：['majority', 'tfidf_lr', 'sbert_lr', 'bert_base', 'bert_improved']
+[01:51:06] INFO erroranalysis | 测试集中来自训练池已见记者会的样本：118 / 308
+[01:51:06] INFO erroranalysis | 折外预测协议：GroupKFold(by group)
+[01:53:32] INFO erroranalysis | === 新一次运行 2026-09-10 01:53:32 ===
+[01:53:38] INFO erroranalysis | 已找到模型结果：['majority', 'tfidf_lr', 'sbert_lr', 'bert_base', 'bert_improved']
+[01:53:38] INFO erroranalysis | 测试集中来自训练池已见记者会的样本：118 / 308
+[01:53:38] INFO erroranalysis | 折外预测协议：GroupKFold(by group)
+[01:53:58] INFO erroranalysis | 最佳模型 = bert_base (Macro-F1=0.5575)
+[01:53:59] INFO erroranalysis | TF-IDF 类别特征词已导出
+[01:53:59] INFO erroranalysis | 错误分析完成
+[02:03:12] INFO erroranalysis | === 新一次运行 2026-09-10 02:03:12 ===
+[02:03:18] INFO erroranalysis | 已找到模型结果：['majority', 'tfidf_lr', 'sbert_lr', 'bert_base', 'bert_improved']
+[02:03:18] INFO erroranalysis | 测试集中来自训练池已见记者会的样本：118 / 308
+[02:03:18] INFO erroranalysis | 折外预测协议：GroupKFold(by group)
+[02:03:37] INFO erroranalysis | 最佳模型 = bert_base (Macro-F1=0.5575)
+[02:03:39] INFO erroranalysis | TF-IDF 类别特征词已导出
+[02:03:39] INFO erroranalysis | 错误分析完成

@@ -1,0 +1,366 @@
+{
+  "cv_protocol": "StratifiedKFold",
+  "trials": [
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.5535,
+      "cv_macro_f1_std": 0.0225,
+      "cv_accuracy_mean": 0.5542,
+      "cv_fold_scores": [
+        0.5405,
+        0.528,
+        0.5765,
+        0.5379,
+        0.5844
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.5526,
+      "cv_macro_f1_std": 0.022,
+      "cv_accuracy_mean": 0.5534,
+      "cv_fold_scores": [
+        0.5405,
+        0.528,
+        0.5765,
+        0.5364,
+        0.5816
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.5521,
+      "cv_macro_f1_std": 0.0229,
+      "cv_accuracy_mean": 0.5528,
+      "cv_fold_scores": [
+        0.5377,
+        0.5266,
+        0.5807,
+        0.5366,
+        0.5787
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.5509,
+      "cv_macro_f1_std": 0.0216,
+      "cv_accuracy_mean": 0.5516,
+      "cv_fold_scores": [
+        0.5377,
+        0.5266,
+        0.5807,
+        0.5366,
+        0.5728
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.5446,
+      "cv_macro_f1_std": 0.0212,
+      "cv_accuracy_mean": 0.5455,
+      "cv_fold_scores": [
+        0.5187,
+        0.5242,
+        0.5763,
+        0.5467,
+        0.5568
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.5442,
+      "cv_macro_f1_std": 0.0213,
+      "cv_accuracy_mean": 0.5452,
+      "cv_fold_scores": [
+        0.5187,
+        0.5242,
+        0.5763,
+        0.5438,
+        0.5581
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.5441,
+      "cv_macro_f1_std": 0.0089,
+      "cv_accuracy_mean": 0.5455,
+      "cv_fold_scores": [
+        0.53,
+        0.546,
+        0.5503,
+        0.5388,
+        0.5553
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.5438,
+      "cv_macro_f1_std": 0.0091,
+      "cv_accuracy_mean": 0.5452,
+      "cv_fold_scores": [
+        0.53,
+        0.546,
+        0.5503,
+        0.5373,
+        0.5553
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.5428,
+      "cv_macro_f1_std": 0.009,
+      "cv_accuracy_mean": 0.5444,
+      "cv_fold_scores": [
+        0.5401,
+        0.5369,
+        0.5487,
+        0.5314,
+        0.5569
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.5428,
+      "cv_macro_f1_std": 0.0074,
+      "cv_accuracy_mean": 0.5444,
+      "cv_fold_scores": [
+        0.5401,
+        0.5369,
+        0.5487,
+        0.5344,
+        0.5541
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.5363,
+      "cv_macro_f1_std": 0.0117,
+      "cv_accuracy_mean": 0.538,
+      "cv_fold_scores": [
+        0.5416,
+        0.5345,
+        0.546,
+        0.5143,
+        0.5451
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.536,
+      "cv_macro_f1_std": 0.0107,
+      "cv_accuracy_mean": 0.5377,
+      "cv_fold_scores": [
+        0.5416,
+        0.5345,
+        0.546,
+        0.5159,
+        0.5419
+      ]
+    }
+  ],
+  "best": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "class_weight": null,
+    "C": 1.0,
+    "cv_macro_f1_mean": 0.5535,
+    "cv_macro_f1_std": 0.0225,
+    "cv_accuracy_mean": 0.5542,
+    "cv_fold_scores": [
+      0.5405,
+      0.528,
+      0.5765,
+      0.5379,
+      0.5844
+    ]
+  },
+  "vector_dim": 7422,
+  "top_features": {
+    "Entailment": [
+      {
+        "feature": "born",
+        "weight": 1.1875
+      },
+      {
+        "feature": "de",
+        "weight": 1.1559
+      },
+      {
+        "feature": "published",
+        "weight": 1.0511
+      },
+      {
+        "feature": "king",
+        "weight": 0.9879
+      },
+      {
+        "feature": "2010",
+        "weight": 0.9764
+      },
+      {
+        "feature": "such",
+        "weight": 0.9512
+      },
+      {
+        "feature": "length",
+        "weight": 0.9438
+      },
+      {
+        "feature": "lighting",
+        "weight": 0.9214
+      },
+      {
+        "feature": "europe",
+        "weight": 0.9204
+      },
+      {
+        "feature": "families",
+        "weight": 0.9157
+      },
+      {
+        "feature": "philadelphia",
+        "weight": 0.8975
+      },
+      {
+        "feature": "non",
+        "weight": 0.8896
+      },
+      {
+        "feature": "began",
+        "weight": 0.8863
+      },
+      {
+        "feature": "today",
+        "weight": 0.8703
+      },
+      {
+        "feature": "provides",
+        "weight": 0.8019
+      }
+    ],
+    "Not Entailment": [
+      {
+        "feature": "have",
+        "weight": 2.1806
+      },
+      {
+        "feature": "of",
+        "weight": 1.543
+      },
+      {
+        "feature": "was",
+        "weight": 1.5223
+      },
+      {
+        "feature": "that",
+        "weight": 1.5028
+      },
+      {
+        "feature": "most",
+        "weight": 1.4768
+      },
+      {
+        "feature": "the",
+        "weight": 1.4436
+      },
+      {
+        "feature": "to",
+        "weight": 1.4226
+      },
+      {
+        "feature": "many",
+        "weight": 1.3489
+      },
+      {
+        "feature": "some",
+        "weight": 1.3115
+      },
+      {
+        "feature": "not",
+        "weight": 1.2676
+      },
+      {
+        "feature": "also",
+        "weight": 1.2534
+      },
+      {
+        "feature": "battle",
+        "weight": 1.1718
+      },
+      {
+        "feature": "father",
+        "weight": 1.1487
+      },
+      {
+        "feature": "is",
+        "weight": 1.1461
+      },
+      {
+        "feature": "more",
+        "weight": 1.1351
+      }
+    ]
+  }
+}

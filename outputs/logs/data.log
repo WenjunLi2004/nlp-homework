@@ -1,0 +1,119 @@
+[17:52:12] INFO data | 加载任务 qnli (nyu-mll/glue)
+[17:52:19] INFO data |   qnli/train 下采样至 3448 条
+[17:52:19] INFO data |   清洗 qnli: 3448 -> 3448 条
+[17:52:19] INFO data |   qnli/test 下采样至 308 条
+[17:52:19] INFO data |   清洗 qnli: 308 -> 308 条
+[17:52:19] INFO data |   划分验证集 StratifiedShuffleSplit: train=2758 val=690
+[19:00:06] INFO data | === 新一次运行 2026-09-09 19:00:06 ===
+[19:00:27] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[19:00:34] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[19:00:34] INFO data |   清洗 qevasion: 308 -> 308 条
+[19:00:34] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[19:02:05] INFO data | === 新一次运行 2026-09-09 19:02:05 ===
+[22:24:59] INFO data | === 新一次运行 2026-09-09 22:24:59 ===
+[22:24:59] INFO data | 加载任务 qnli (nyu-mll/glue)
+[22:25:04] INFO data |   qnli/train 下采样至 3448 条
+[22:25:04] INFO data |   清洗 qnli: 3448 -> 3448 条
+[22:25:04] INFO data |   qnli/test 下采样至 308 条
+[22:25:04] INFO data |   清洗 qnli: 308 -> 308 条
+[22:25:04] INFO data |   划分验证集 StratifiedShuffleSplit: train=2758 val=690
+[01:36:48] INFO data | === 新一次运行 2026-09-10 01:36:48 ===
+[01:36:49] INFO data | 加载任务 qnli (nyu-mll/glue)
+[01:36:55] INFO data |   qnli/train 下采样至 3448 条
+[01:36:55] INFO data |   清洗 qnli: 3448 -> 3448 条
+[01:36:55] INFO data |   qnli/test 下采样至 308 条
+[01:36:55] INFO data |   清洗 qnli: 308 -> 308 条
+[01:36:55] INFO data |   划分验证集 StratifiedShuffleSplit: train=2758 val=690
+[01:49:17] INFO data | === 新一次运行 2026-09-10 01:49:17 ===
+[01:49:17] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[01:49:22] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[01:49:22] INFO data |   清洗 qevasion: 308 -> 308 条
+[01:49:22] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[01:51:00] INFO data | === 新一次运行 2026-09-10 01:51:00 ===
+[01:51:00] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[01:51:04] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[01:51:04] INFO data |   清洗 qevasion: 308 -> 308 条
+[01:51:04] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[01:53:32] INFO data | === 新一次运行 2026-09-10 01:53:32 ===
+[01:53:32] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[01:53:36] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[01:53:36] INFO data |   清洗 qevasion: 308 -> 308 条
+[01:53:36] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[01:56:41] INFO data | === 新一次运行 2026-09-10 01:56:41 ===
+[01:56:42] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[01:56:46] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[01:56:46] INFO data |   清洗 qevasion: 308 -> 308 条
+[01:56:46] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[01:57:42] INFO data | === 新一次运行 2026-09-10 01:57:42 ===
+[01:57:43] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[01:57:47] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[01:57:47] INFO data |   清洗 qevasion: 308 -> 308 条
+[01:57:47] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[01:58:54] INFO data | === 新一次运行 2026-09-10 01:58:54 ===
+[01:58:55] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[01:58:59] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[01:58:59] INFO data |   清洗 qevasion: 308 -> 308 条
+[01:58:59] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[01:59:56] INFO data | === 新一次运行 2026-09-10 01:59:56 ===
+[01:59:56] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:00:01] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:00:01] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:00:01] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[02:01:14] INFO data | === 新一次运行 2026-09-10 02:01:14 ===
+[02:01:14] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:01:18] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:01:18] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:01:18] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[02:02:13] INFO data | === 新一次运行 2026-09-10 02:02:13 ===
+[02:02:13] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:02:17] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:02:17] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:02:17] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[02:03:12] INFO data | === 新一次运行 2026-09-10 02:03:12 ===
+[02:03:12] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:03:16] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:03:16] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:03:16] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[02:09:43] INFO data | === 新一次运行 2026-09-10 02:09:43 ===
+[02:09:43] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:09:45] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:09:45] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:09:45] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[02:11:10] INFO data | === 新一次运行 2026-09-10 02:11:10 ===
+[02:11:10] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:11:14] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:11:14] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:11:15] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[02:11:15] INFO data | 加载任务 qnli (nyu-mll/glue)
+[02:11:19] INFO data |   qnli/train 下采样至 3448 条
+[02:11:19] INFO data |   清洗 qnli: 3448 -> 3448 条
+[02:11:19] INFO data |   qnli/test 下采样至 308 条
+[02:11:19] INFO data |   清洗 qnli: 308 -> 308 条
+[02:11:19] INFO data |   划分验证集 StratifiedShuffleSplit: train=2758 val=690
+[14:36:45] INFO data | === 新一次运行 2026-09-10 14:36:45 ===
+[14:36:56] INFO data | === 新一次运行 2026-09-10 14:36:56 ===
+[14:36:57] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[14:37:03] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[14:37:03] INFO data |   清洗 qevasion: 308 -> 308 条
+[14:37:03] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[22:18:29] INFO data | === 新一次运行 2026-09-19 22:18:29 ===
+[22:18:30] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[22:18:40] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[22:18:40] INFO data |   清洗 qevasion: 308 -> 308 条
+[22:18:40] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[22:21:21] INFO data | === 新一次运行 2026-09-19 22:21:21 ===
+[22:21:38] INFO data | === 新一次运行 2026-09-19 22:21:38 ===
+[22:21:39] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[22:21:44] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[22:21:44] INFO data |   清洗 qevasion: 308 -> 308 条
+[22:21:44] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[22:22:27] INFO data | === 新一次运行 2026-09-19 22:22:27 ===
+[22:22:28] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[22:22:33] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[22:22:33] INFO data |   清洗 qevasion: 308 -> 308 条
+[22:22:33] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[22:22:49] INFO data | === 新一次运行 2026-09-19 22:22:49 ===
+[22:22:49] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[22:22:53] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[22:22:53] INFO data |   清洗 qevasion: 308 -> 308 条
+[22:22:53] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646

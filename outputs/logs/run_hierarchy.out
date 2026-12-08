@@ -1,0 +1,101 @@
+[22:22:49] INFO data | === 新一次运行 2026-09-19 22:22:49 ===
+[22:22:49] INFO hierarchy | === 新一次运行 2026-09-19 22:22:49 ===
+[22:22:49] INFO bert | === 新一次运行 2026-09-19 22:22:49 ===
+[22:22:49] INFO run_hierarchy | === 新一次运行 2026-09-19 22:22:49 ===
+[22:22:49] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[22:22:53] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[22:22:53] INFO data |   清洗 qevasion: 308 -> 308 条
+[22:22:53] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646
+[22:22:53] INFO hierarchy | 层级实测：9/9 个细类映射完全确定，整体纯度 1.0000
+[22:22:53] INFO run_hierarchy | A 扁平三分类（已有）Macro-F1 0.5490±0.0124
+[22:22:53] INFO run_hierarchy | === B 多任务（3 颗种子）===
+[22:22:56] INFO bert | 辅助任务标签 9 类: ['Claims ignorance', 'Clarification', 'Declining to answer', 'Deflection', 'Dodging', 'Explicit', 'General', 'Implicit', 'Partial/half-answer']
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9885.60it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.bias              | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[22:28:54] INFO bert |   [hier_mtl] {'epoch': 1, 'train_loss': 1.5565, 'val_macro_f1': 0.253, 'val_accuracy': 0.6115, 'elapsed_s': 355.6}
+[22:36:24] INFO bert |   [hier_mtl] {'epoch': 2, 'train_loss': 1.3507, 'val_macro_f1': 0.5988, 'val_accuracy': 0.6207, 'elapsed_s': 806.4}
+[22:45:09] INFO bert |   [hier_mtl] {'epoch': 3, 'train_loss': 1.1482, 'val_macro_f1': 0.5847, 'val_accuracy': 0.6641, 'elapsed_s': 1330.7}
+[22:55:36] INFO bert |   [hier_mtl] {'epoch': 4, 'train_loss': 0.9883, 'val_macro_f1': 0.5731, 'val_accuracy': 0.6378, 'elapsed_s': 1957.5}
+[22:55:36] INFO bert |   [hier_mtl] 验证集 Macro-F1 连续 2 轮未提升，早停于 epoch 4
+[22:56:01] INFO bert | [hier_mtl] test Macro-F1=0.5561 Acc=0.6299 (best epoch 2, 1957.5 s)
+  [figure] outputs/figures/fig_cm_hier_mtl.png
+[22:56:27] INFO run_hierarchy | B 自洽率 0.4286；自洽子集准确率 0.4545 vs 不自洽 0.7614
+[22:56:30] INFO bert | 辅助任务标签 9 类: ['Claims ignorance', 'Clarification', 'Declining to answer', 'Deflection', 'Dodging', 'Explicit', 'General', 'Implicit', 'Partial/half-answer']
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7429.69it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.bias              | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[23:07:59] INFO bert |   [hier_mtl_seed2023] {'epoch': 1, 'train_loss': 1.5039, 'val_macro_f1': 0.253, 'val_accuracy': 0.6115, 'elapsed_s': 684.7}
+[23:19:48] INFO bert |   [hier_mtl_seed2023] {'epoch': 2, 'train_loss': 1.3402, 'val_macro_f1': 0.6017, 'val_accuracy': 0.6625, 'elapsed_s': 1393.9}
+[23:33:12] INFO bert |   [hier_mtl_seed2023] {'epoch': 3, 'train_loss': 1.1353, 'val_macro_f1': 0.5964, 'val_accuracy': 0.6331, 'elapsed_s': 2197.5}
+[23:43:08] INFO bert |   [hier_mtl_seed2023] {'epoch': 4, 'train_loss': 0.9721, 'val_macro_f1': 0.595, 'val_accuracy': 0.6517, 'elapsed_s': 2793.4}
+[23:43:08] INFO bert |   [hier_mtl_seed2023] 验证集 Macro-F1 连续 2 轮未提升，早停于 epoch 4
+[23:43:28] INFO bert | [hier_mtl_seed2023] test Macro-F1=0.5311 Acc=0.6721 (best epoch 2, 2793.4 s)
+  [figure] outputs/figures/fig_cm_hier_mtl_seed2023.png
+[23:43:32] INFO bert | 辅助任务标签 9 类: ['Claims ignorance', 'Clarification', 'Declining to answer', 'Deflection', 'Dodging', 'Explicit', 'General', 'Implicit', 'Partial/half-answer']
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9284.23it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.bias              | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[23:52:37] INFO bert |   [hier_mtl_seed20240101] {'epoch': 1, 'train_loss': 1.5306, 'val_macro_f1': 0.2526, 'val_accuracy': 0.6099, 'elapsed_s': 542.1}
+[00:01:21] INFO bert |   [hier_mtl_seed20240101] {'epoch': 2, 'train_loss': 1.3325, 'val_macro_f1': 0.6062, 'val_accuracy': 0.678, 'elapsed_s': 1066.6}
+[00:09:43] INFO bert |   [hier_mtl_seed20240101] {'epoch': 3, 'train_loss': 1.1369, 'val_macro_f1': 0.5919, 'val_accuracy': 0.6533, 'elapsed_s': 1567.7}
+[00:18:30] INFO bert |   [hier_mtl_seed20240101] {'epoch': 4, 'train_loss': 0.966, 'val_macro_f1': 0.6138, 'val_accuracy': 0.6625, 'elapsed_s': 2095.4}
+[00:18:49] INFO bert | [hier_mtl_seed20240101] test Macro-F1=0.5620 Acc=0.6364 (best epoch 4, 2097.8 s)
+  [figure] outputs/figures/fig_cm_hier_mtl_seed20240101.png
+[00:18:50] INFO run_hierarchy | === C 层级解码（3 颗种子）===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 3514.72it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.bias              | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[00:28:28] INFO bert |   [hier_fine9] {'epoch': 1, 'train_loss': 1.9414, 'val_macro_f1': 0.1198, 'val_accuracy': 0.3034, 'elapsed_s': 571.7}
+[00:38:15] INFO bert |   [hier_fine9] {'epoch': 2, 'train_loss': 1.6507, 'val_macro_f1': 0.2884, 'val_accuracy': 0.3235, 'elapsed_s': 1158.8}
+/opt/homebrew/Cellar/python@3.13/3.13.15/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-62570-rxuckn2l'}
+  warnings.warn(

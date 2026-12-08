@@ -1,0 +1,118 @@
+{
+  "source": "qevasion",
+  "target": "qnli",
+  "label_projection": {
+    "Clear Reply": "Entailment",
+    "Ambivalent Reply": "Not Entailment",
+    "Clear Non-Reply": "Not Entailment"
+  },
+  "target_data_report": {
+    "task": "qnli",
+    "hf_path": "nyu-mll/glue",
+    "hf_name": "qnli",
+    "accessed": "2026-09-10",
+    "labels": [
+      "Entailment",
+      "Not Entailment"
+    ],
+    "label_map": {
+      "0": "Entailment",
+      "1": "Not Entailment"
+    },
+    "field_mapping": {
+      "text_a": "question (问题 question)",
+      "text_b": "sentence (候选句 sentence)",
+      "label": "label",
+      "group": "(无)"
+    },
+    "split_val_strategy": "StratifiedShuffleSplit",
+    "val_ratio": 0.2,
+    "seed": 42,
+    "raw_audit": [
+      {
+        "split": "train",
+        "n_raw": 3448,
+        "empty_text_a": 0,
+        "empty_text_b": 0,
+        "null_label": 0,
+        "unmapped_label": [],
+        "dup_pairs": 0,
+        "dup_groups": 0,
+        "dup_groups_label_conflict": 0,
+        "len_a_mean_chars": 57.9,
+        "len_b_mean_chars": 165.2,
+        "len_a_mean_words": 9.8,
+        "len_b_mean_words": 26.5,
+        "n_groups": 0
+      },
+      {
+        "split": "test",
+        "n_raw": 308,
+        "empty_text_a": 0,
+        "empty_text_b": 0,
+        "null_label": 0,
+        "unmapped_label": [],
+        "dup_pairs": 0,
+        "dup_groups": 0,
+        "dup_groups_label_conflict": 0,
+        "len_a_mean_chars": 58.5,
+        "len_b_mean_chars": 176.9,
+        "len_a_mean_words": 10.0,
+        "len_b_mean_words": 28.4,
+        "n_groups": 0
+      }
+    ],
+    "final_sizes": {
+      "train": 2758,
+      "val": 690,
+      "test": 308
+    },
+    "label_distribution": {
+      "train": {
+        "Entailment": 1379,
+        "Not Entailment": 1379
+      },
+      "val": {
+        "Entailment": 345,
+        "Not Entailment": 345
+      },
+      "test": {
+        "Entailment": 152,
+        "Not Entailment": 156
+      }
+    },
+    "group_leakage_check": {
+      "train∩val": 0,
+      "train∩test": 0,
+      "val∩test": 0,
+      "train∩val(问答对)": 0,
+      "train∩test(问答对)": 0,
+      "val∩test(问答对)": 0
+    }
+  },
+  "results": {
+    "迁移数据-多数类基线": {
+      "accuracy": 0.4935064935064935,
+      "macro_f1": 0.33043478260869563
+    },
+    "迁移数据-TFIDF+LR": {
+      "accuracy": 0.6071428571428571,
+      "macro_f1": 0.6069398301956441,
+      "config": {
+        "ngram_range": "(1, 1)",
+        "class_weight": "None",
+        "C": "1.0"
+      }
+    },
+    "直接迁移-零样本": {
+      "accuracy": 0.6006493506493507,
+      "macro_f1": 0.5385346245203728
+    },
+    "适配后训练-RoBERTa": {
+      "accuracy": 0.8538961038961039,
+      "macro_f1": 0.8538822413156923,
+      "best_epoch": 4,
+      "train_seconds": 680.3
+    }
+  }
+}

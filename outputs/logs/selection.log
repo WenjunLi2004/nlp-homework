@@ -1,0 +1,134 @@
+[22:24:59] INFO selection | === 新一次运行 2026-09-09 22:24:59 ===
+[22:25:04] INFO selection | 超参选择协议：StratifiedKFold，5 折，训练池 3448 条
+[22:25:05] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.5521, 'cv_macro_f1_std': 0.0229, 'cv_accuracy_mean': 0.5528}
+[22:25:05] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.5535, 'cv_macro_f1_std': 0.0225, 'cv_accuracy_mean': 0.5542}
+[22:25:05] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.5446, 'cv_macro_f1_std': 0.0212, 'cv_accuracy_mean': 0.5455}
+[22:25:05] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.5509, 'cv_macro_f1_std': 0.0216, 'cv_accuracy_mean': 0.5516}
+[22:25:06] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.5526, 'cv_macro_f1_std': 0.022, 'cv_accuracy_mean': 0.5534}
+[22:25:06] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.5442, 'cv_macro_f1_std': 0.0213, 'cv_accuracy_mean': 0.5452}
+[22:25:07] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.5441, 'cv_macro_f1_std': 0.0089, 'cv_accuracy_mean': 0.5455}
+[22:25:07] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.5428, 'cv_macro_f1_std': 0.009, 'cv_accuracy_mean': 0.5444}
+[22:25:08] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.5363, 'cv_macro_f1_std': 0.0117, 'cv_accuracy_mean': 0.538}
+[22:25:08] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.5438, 'cv_macro_f1_std': 0.0091, 'cv_accuracy_mean': 0.5452}
+[22:25:09] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.5428, 'cv_macro_f1_std': 0.0074, 'cv_accuracy_mean': 0.5444}
+[22:25:10] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.536, 'cv_macro_f1_std': 0.0107, 'cv_accuracy_mean': 0.5377}
+[01:36:48] INFO selection | === 新一次运行 2026-09-10 01:36:48 ===
+[01:36:55] INFO selection | 超参选择协议：StratifiedKFold，5 折，训练池 3448 条
+[01:36:55] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.5521, 'cv_macro_f1_std': 0.0229, 'cv_accuracy_mean': 0.5528}
+[01:36:55] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.5535, 'cv_macro_f1_std': 0.0225, 'cv_accuracy_mean': 0.5542}
+[01:36:56] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.5446, 'cv_macro_f1_std': 0.0212, 'cv_accuracy_mean': 0.5455}
+[01:36:56] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.5509, 'cv_macro_f1_std': 0.0216, 'cv_accuracy_mean': 0.5516}
+[01:36:57] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.5526, 'cv_macro_f1_std': 0.022, 'cv_accuracy_mean': 0.5534}
+[01:36:57] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.5442, 'cv_macro_f1_std': 0.0213, 'cv_accuracy_mean': 0.5452}
+[01:36:58] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.5441, 'cv_macro_f1_std': 0.0089, 'cv_accuracy_mean': 0.5455}
+[01:36:58] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.5428, 'cv_macro_f1_std': 0.009, 'cv_accuracy_mean': 0.5444}
+[01:36:59] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.5363, 'cv_macro_f1_std': 0.0117, 'cv_accuracy_mean': 0.538}
+[01:37:00] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.5438, 'cv_macro_f1_std': 0.0091, 'cv_accuracy_mean': 0.5452}
+[01:37:00] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.5428, 'cv_macro_f1_std': 0.0074, 'cv_accuracy_mean': 0.5444}
+[01:37:01] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.536, 'cv_macro_f1_std': 0.0107, 'cv_accuracy_mean': 0.5377}
+[01:49:17] INFO selection | === 新一次运行 2026-09-10 01:49:17 ===
+[01:51:00] INFO selection | === 新一次运行 2026-09-10 01:51:00 ===
+[01:53:32] INFO selection | === 新一次运行 2026-09-10 01:53:32 ===
+[01:56:41] INFO selection | === 新一次运行 2026-09-10 01:56:41 ===
+[01:56:46] INFO selection | 超参选择协议：GroupKFold(by group)，5 折，训练池 3356 条
+[01:56:48] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.3253, 'cv_macro_f1_std': 0.0087, 'cv_accuracy_mean': 0.6093}
+[01:56:50] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.3664, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.6099}
+[01:56:53] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.415, 'cv_macro_f1_std': 0.0306, 'cv_accuracy_mean': 0.5834}
+[01:56:55] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.4654, 'cv_macro_f1_std': 0.0343, 'cv_accuracy_mean': 0.5277}
+[01:56:57] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.465, 'cv_macro_f1_std': 0.0389, 'cv_accuracy_mean': 0.5295}
+[01:56:59] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.4592, 'cv_macro_f1_std': 0.0351, 'cv_accuracy_mean': 0.5349}
+[01:57:05] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.299, 'cv_macro_f1_std': 0.0094, 'cv_accuracy_mean': 0.6058}
+[01:57:11] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.3347, 'cv_macro_f1_std': 0.0154, 'cv_accuracy_mean': 0.6135}
+[01:57:19] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.3959, 'cv_macro_f1_std': 0.0237, 'cv_accuracy_mean': 0.6165}
+[01:57:25] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.4859, 'cv_macro_f1_std': 0.0254, 'cv_accuracy_mean': 0.573}
+[01:57:31] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.4875, 'cv_macro_f1_std': 0.0324, 'cv_accuracy_mean': 0.5811}
+[01:57:39] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.4775, 'cv_macro_f1_std': 0.0414, 'cv_accuracy_mean': 0.5885}
+[01:57:42] INFO selection | === 新一次运行 2026-09-10 01:57:42 ===
+[01:57:59] INFO selection | 超参选择协议：GroupKFold(by group)，5 折，训练池 3356 条
+[01:58:00] INFO selection |   {'variant': 'pair', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.4774, 'cv_macro_f1_std': 0.0155, 'cv_accuracy_mean': 0.6245}
+[01:58:01] INFO selection |   {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[01:58:02] INFO selection |   {'variant': 'pair', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4967, 'cv_macro_f1_std': 0.017, 'cv_accuracy_mean': 0.6198}
+[01:58:03] INFO selection |   {'variant': 'pair', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5081, 'cv_macro_f1_std': 0.0097, 'cv_accuracy_mean': 0.5575}
+[01:58:04] INFO selection |   {'variant': 'pair', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.5027, 'cv_macro_f1_std': 0.0054, 'cv_accuracy_mean': 0.5989}
+[01:58:06] INFO selection |   {'variant': 'pair', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5031, 'cv_macro_f1_std': 0.0098, 'cv_accuracy_mean': 0.5572}
+[01:58:06] INFO selection |   {'variant': 'concat', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.4641, 'cv_macro_f1_std': 0.0176, 'cv_accuracy_mean': 0.6192}
+[01:58:06] INFO selection |   {'variant': 'concat', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5001, 'cv_macro_f1_std': 0.0194, 'cv_accuracy_mean': 0.5438}
+[01:58:06] INFO selection |   {'variant': 'concat', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4842, 'cv_macro_f1_std': 0.0138, 'cv_accuracy_mean': 0.6093}
+[01:58:07] INFO selection |   {'variant': 'concat', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4931, 'cv_macro_f1_std': 0.0227, 'cv_accuracy_mean': 0.539}
+[01:58:07] INFO selection |   {'variant': 'concat', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4984, 'cv_macro_f1_std': 0.0152, 'cv_accuracy_mean': 0.5971}
+[01:58:08] INFO selection |   {'variant': 'concat', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4846, 'cv_macro_f1_std': 0.0148, 'cv_accuracy_mean': 0.5358}
+[01:58:08] INFO selection |   {'variant': 'joint', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.3375, 'cv_macro_f1_std': 0.016, 'cv_accuracy_mean': 0.5947}
+[01:58:08] INFO selection |   {'variant': 'joint', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4205, 'cv_macro_f1_std': 0.0128, 'cv_accuracy_mean': 0.466}
+[01:58:08] INFO selection |   {'variant': 'joint', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.3572, 'cv_macro_f1_std': 0.0159, 'cv_accuracy_mean': 0.5882}
+[01:58:08] INFO selection |   {'variant': 'joint', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4188, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.4648}
+[01:58:08] INFO selection |   {'variant': 'joint', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.3977, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.5751}
+[01:58:08] INFO selection |   {'variant': 'joint', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4229, 'cv_macro_f1_std': 0.0157, 'cv_accuracy_mean': 0.4708}
+[01:58:55] INFO selection | === 新一次运行 2026-09-10 01:58:55 ===
+[01:59:00] INFO selection | 超参选择协议：GroupKFold(by group)，5 折，训练池 3356 条
+[01:59:02] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.3253, 'cv_macro_f1_std': 0.0087, 'cv_accuracy_mean': 0.6093}
+[01:59:04] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.3664, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.6099}
+[01:59:06] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.415, 'cv_macro_f1_std': 0.0306, 'cv_accuracy_mean': 0.5834}
+[01:59:08] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.4654, 'cv_macro_f1_std': 0.0343, 'cv_accuracy_mean': 0.5277}
+[01:59:10] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.465, 'cv_macro_f1_std': 0.0389, 'cv_accuracy_mean': 0.5295}
+[01:59:13] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.4592, 'cv_macro_f1_std': 0.0351, 'cv_accuracy_mean': 0.5349}
+[01:59:18] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.299, 'cv_macro_f1_std': 0.0094, 'cv_accuracy_mean': 0.6058}
+[01:59:24] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.3347, 'cv_macro_f1_std': 0.0154, 'cv_accuracy_mean': 0.6135}
+[01:59:32] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.3959, 'cv_macro_f1_std': 0.0237, 'cv_accuracy_mean': 0.6165}
+[01:59:38] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.4859, 'cv_macro_f1_std': 0.0254, 'cv_accuracy_mean': 0.573}
+[01:59:45] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.4875, 'cv_macro_f1_std': 0.0324, 'cv_accuracy_mean': 0.5811}
+[01:59:53] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.4775, 'cv_macro_f1_std': 0.0414, 'cv_accuracy_mean': 0.5885}
+[01:59:56] INFO selection | === 新一次运行 2026-09-10 01:59:56 ===
+[02:00:13] INFO selection | 超参选择协议：GroupKFold(by group)，5 折，训练池 3356 条
+[02:00:14] INFO selection |   {'variant': 'pair', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.4774, 'cv_macro_f1_std': 0.0155, 'cv_accuracy_mean': 0.6245}
+[02:00:14] INFO selection |   {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[02:00:15] INFO selection |   {'variant': 'pair', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4967, 'cv_macro_f1_std': 0.017, 'cv_accuracy_mean': 0.6198}
+[02:00:16] INFO selection |   {'variant': 'pair', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5081, 'cv_macro_f1_std': 0.0097, 'cv_accuracy_mean': 0.5575}
+[02:00:18] INFO selection |   {'variant': 'pair', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.5027, 'cv_macro_f1_std': 0.0054, 'cv_accuracy_mean': 0.5989}
+[02:00:19] INFO selection |   {'variant': 'pair', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5031, 'cv_macro_f1_std': 0.0098, 'cv_accuracy_mean': 0.5572}
+[02:00:20] INFO selection |   {'variant': 'concat', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.4641, 'cv_macro_f1_std': 0.0176, 'cv_accuracy_mean': 0.6192}
+[02:00:20] INFO selection |   {'variant': 'concat', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5001, 'cv_macro_f1_std': 0.0194, 'cv_accuracy_mean': 0.5438}
+[02:00:20] INFO selection |   {'variant': 'concat', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4842, 'cv_macro_f1_std': 0.0138, 'cv_accuracy_mean': 0.6093}
+[02:00:21] INFO selection |   {'variant': 'concat', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4931, 'cv_macro_f1_std': 0.0227, 'cv_accuracy_mean': 0.539}
+[02:00:21] INFO selection |   {'variant': 'concat', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4984, 'cv_macro_f1_std': 0.0152, 'cv_accuracy_mean': 0.5971}
+[02:00:21] INFO selection |   {'variant': 'concat', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4846, 'cv_macro_f1_std': 0.0148, 'cv_accuracy_mean': 0.5358}
+[02:00:21] INFO selection |   {'variant': 'joint', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.3375, 'cv_macro_f1_std': 0.016, 'cv_accuracy_mean': 0.5947}
+[02:00:22] INFO selection |   {'variant': 'joint', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4205, 'cv_macro_f1_std': 0.0128, 'cv_accuracy_mean': 0.466}
+[02:00:22] INFO selection |   {'variant': 'joint', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.3572, 'cv_macro_f1_std': 0.0159, 'cv_accuracy_mean': 0.5882}
+[02:00:22] INFO selection |   {'variant': 'joint', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4188, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.4648}
+[02:00:22] INFO selection |   {'variant': 'joint', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.3977, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.5751}
+[02:00:22] INFO selection |   {'variant': 'joint', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4229, 'cv_macro_f1_std': 0.0157, 'cv_accuracy_mean': 0.4708}
+[02:01:14] INFO selection | === 新一次运行 2026-09-10 02:01:14 ===
+[02:01:19] INFO selection | 超参选择协议：GroupKFold(by group)，5 折，训练池 3356 条
+[02:01:21] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.3253, 'cv_macro_f1_std': 0.0087, 'cv_accuracy_mean': 0.6093}
+[02:01:23] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.3664, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.6099}
+[02:01:25] INFO selection |   {'ngram_range': (1, 1), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.415, 'cv_macro_f1_std': 0.0306, 'cv_accuracy_mean': 0.5834}
+[02:01:27] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.4654, 'cv_macro_f1_std': 0.0343, 'cv_accuracy_mean': 0.5277}
+[02:01:29] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.465, 'cv_macro_f1_std': 0.0389, 'cv_accuracy_mean': 0.5295}
+[02:01:31] INFO selection |   {'ngram_range': (1, 1), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.4592, 'cv_macro_f1_std': 0.0351, 'cv_accuracy_mean': 0.5349}
+[02:01:37] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 0.5, 'cv_macro_f1_mean': 0.299, 'cv_macro_f1_std': 0.0094, 'cv_accuracy_mean': 0.6058}
+[02:01:43] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.3347, 'cv_macro_f1_std': 0.0154, 'cv_accuracy_mean': 0.6135}
+[02:01:50] INFO selection |   {'ngram_range': (1, 2), 'class_weight': None, 'C': 4.0, 'cv_macro_f1_mean': 0.3959, 'cv_macro_f1_std': 0.0237, 'cv_accuracy_mean': 0.6165}
+[02:01:55] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 0.5, 'cv_macro_f1_mean': 0.4859, 'cv_macro_f1_std': 0.0254, 'cv_accuracy_mean': 0.573}
+[02:02:02] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.4875, 'cv_macro_f1_std': 0.0324, 'cv_accuracy_mean': 0.5811}
+[02:02:10] INFO selection |   {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 4.0, 'cv_macro_f1_mean': 0.4775, 'cv_macro_f1_std': 0.0414, 'cv_accuracy_mean': 0.5885}
+[02:02:13] INFO selection | === 新一次运行 2026-09-10 02:02:13 ===
+[02:02:29] INFO selection | 超参选择协议：GroupKFold(by group)，5 折，训练池 3356 条
+[02:02:29] INFO selection |   {'variant': 'pair', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.4774, 'cv_macro_f1_std': 0.0155, 'cv_accuracy_mean': 0.6245}
+[02:02:30] INFO selection |   {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[02:02:31] INFO selection |   {'variant': 'pair', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4967, 'cv_macro_f1_std': 0.017, 'cv_accuracy_mean': 0.6198}
+[02:02:32] INFO selection |   {'variant': 'pair', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5081, 'cv_macro_f1_std': 0.0097, 'cv_accuracy_mean': 0.5575}
+[02:02:33] INFO selection |   {'variant': 'pair', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.5027, 'cv_macro_f1_std': 0.0054, 'cv_accuracy_mean': 0.5989}
+[02:02:35] INFO selection |   {'variant': 'pair', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5031, 'cv_macro_f1_std': 0.0098, 'cv_accuracy_mean': 0.5572}
+[02:02:35] INFO selection |   {'variant': 'concat', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.4641, 'cv_macro_f1_std': 0.0176, 'cv_accuracy_mean': 0.6192}
+[02:02:35] INFO selection |   {'variant': 'concat', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5001, 'cv_macro_f1_std': 0.0194, 'cv_accuracy_mean': 0.5438}
+[02:02:35] INFO selection |   {'variant': 'concat', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4842, 'cv_macro_f1_std': 0.0138, 'cv_accuracy_mean': 0.6093}
+[02:02:36] INFO selection |   {'variant': 'concat', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4931, 'cv_macro_f1_std': 0.0227, 'cv_accuracy_mean': 0.539}
+[02:02:36] INFO selection |   {'variant': 'concat', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.4984, 'cv_macro_f1_std': 0.0152, 'cv_accuracy_mean': 0.5971}
+[02:02:36] INFO selection |   {'variant': 'concat', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4846, 'cv_macro_f1_std': 0.0148, 'cv_accuracy_mean': 0.5358}
+[02:02:36] INFO selection |   {'variant': 'joint', 'C': 0.5, 'class_weight': None, 'cv_macro_f1_mean': 0.3375, 'cv_macro_f1_std': 0.016, 'cv_accuracy_mean': 0.5947}
+[02:02:37] INFO selection |   {'variant': 'joint', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4205, 'cv_macro_f1_std': 0.0128, 'cv_accuracy_mean': 0.466}
+[02:02:37] INFO selection |   {'variant': 'joint', 'C': 1.0, 'class_weight': None, 'cv_macro_f1_mean': 0.3572, 'cv_macro_f1_std': 0.0159, 'cv_accuracy_mean': 0.5882}
+[02:02:37] INFO selection |   {'variant': 'joint', 'C': 1.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4188, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.4648}
+[02:02:37] INFO selection |   {'variant': 'joint', 'C': 4.0, 'class_weight': None, 'cv_macro_f1_mean': 0.3977, 'cv_macro_f1_std': 0.0163, 'cv_accuracy_mean': 0.5751}
+[02:02:37] INFO selection |   {'variant': 'joint', 'C': 4.0, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.4229, 'cv_macro_f1_std': 0.0157, 'cv_accuracy_mean': 0.4708}
+[02:03:12] INFO selection | === 新一次运行 2026-09-10 02:03:12 ===

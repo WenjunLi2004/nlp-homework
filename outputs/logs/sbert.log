@@ -1,0 +1,47 @@
+[17:13:47] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[17:13:57] INFO sbert | 句向量模型加载 耗时 10.17 s
+[17:19:02] INFO sbert | 全部文本编码 耗时 304.33 s
+[17:19:02] INFO sbert | 句向量维度 768
+[17:19:12] INFO sbert | 句向量+LR 交叉验证网格搜索 耗时 10.22 s
+[17:19:12] INFO sbert | 最佳配置 {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[17:19:13] INFO sbert | [SBERT+LR] test Macro-F1=0.4860 Acc=0.5942  (CV 0.5106±0.0108)
+[01:49:24] INFO sbert | === 新一次运行 2026-09-10 01:49:24 ===
+[01:49:27] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[01:49:37] INFO sbert | 句向量模型加载 耗时 9.84 s
+[01:49:37] INFO sbert | 全部文本编码 耗时 0.05 s
+[01:51:06] INFO sbert | === 新一次运行 2026-09-10 01:51:06 ===
+[01:51:08] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[01:51:17] INFO sbert | 句向量模型加载 耗时 9.08 s
+[01:51:17] INFO sbert | 全部文本编码 耗时 0.05 s
+[01:53:38] INFO sbert | === 新一次运行 2026-09-10 01:53:38 ===
+[01:53:40] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[01:53:50] INFO sbert | 句向量模型加载 耗时 9.76 s
+[01:53:50] INFO sbert | 全部文本编码 耗时 0.05 s
+[01:57:42] INFO sbert | === 新一次运行 2026-09-10 01:57:42 ===
+[01:57:49] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[01:57:59] INFO sbert | 句向量模型加载 耗时 10.30 s
+[01:57:59] INFO sbert | 全部文本编码 耗时 0.05 s
+[01:57:59] INFO sbert | 句向量维度 768
+[01:58:08] INFO sbert | 句向量+LR 交叉验证网格搜索 耗时 9.19 s
+[01:58:08] INFO sbert | 最佳配置 {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[01:58:09] INFO sbert | [SBERT+LR] test Macro-F1=0.4860 Acc=0.5942  (CV 0.5106±0.0108)
+[01:59:56] INFO sbert | === 新一次运行 2026-09-10 01:59:56 ===
+[02:00:03] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[02:00:13] INFO sbert | 句向量模型加载 耗时 10.24 s
+[02:00:13] INFO sbert | 全部文本编码 耗时 0.05 s
+[02:00:13] INFO sbert | 句向量维度 768
+[02:00:22] INFO sbert | 句向量+LR 交叉验证网格搜索 耗时 9.30 s
+[02:00:22] INFO sbert | 最佳配置 {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[02:00:23] INFO sbert | [SBERT+LR] test Macro-F1=0.4860 Acc=0.5942  (CV 0.5106±0.0108)
+[02:02:13] INFO sbert | === 新一次运行 2026-09-10 02:02:13 ===
+[02:02:19] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[02:02:28] INFO sbert | 句向量模型加载 耗时 9.61 s
+[02:02:29] INFO sbert | 全部文本编码 耗时 0.05 s
+[02:02:29] INFO sbert | 句向量维度 768
+[02:02:37] INFO sbert | 句向量+LR 交叉验证网格搜索 耗时 8.57 s
+[02:02:37] INFO sbert | 最佳配置 {'variant': 'pair', 'C': 0.5, 'class_weight': 'balanced', 'cv_macro_f1_mean': 0.5106, 'cv_macro_f1_std': 0.0108, 'cv_accuracy_mean': 0.5602}
+[02:02:38] INFO sbert | [SBERT+LR] test Macro-F1=0.4860 Acc=0.5942  (CV 0.5106±0.0108)
+[02:03:18] INFO sbert | === 新一次运行 2026-09-10 02:03:18 ===
+[02:03:20] INFO sbert | 加载句向量模型 sentence-transformers/all-mpnet-base-v2 (device=mps)
+[02:03:30] INFO sbert | 句向量模型加载 耗时 9.77 s
+[02:03:30] INFO sbert | 全部文本编码 耗时 0.05 s

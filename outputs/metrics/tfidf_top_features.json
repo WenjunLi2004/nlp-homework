@@ -1,0 +1,44 @@
+{
+  "Clear Reply": [
+    "yes",
+    "sep no",
+    "sep yes",
+    "no",
+    "sep sure",
+    "no not",
+    "we",
+    "follow up",
+    "not at",
+    "sep go",
+    "absolutely",
+    "so"
+  ],
+  "Ambivalent Reply": [
+    "and",
+    "this",
+    "believe",
+    "called",
+    "great",
+    "call",
+    "of all",
+    "political",
+    "sep okay",
+    "country",
+    "if you",
+    "that the"
+  ],
+  "Clear Non-Reply": [
+    "don know",
+    "sep don",
+    "don",
+    "question",
+    "you",
+    "what",
+    "to comment",
+    "know",
+    "talk about",
+    "not be",
+    "hear",
+    "sep you"
+  ]
+}

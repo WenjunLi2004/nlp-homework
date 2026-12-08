@@ -1,0 +1,414 @@
+{
+  "best_model": "bert_base",
+  "per_class_best": {
+    "Clear Reply": {
+      "precision": 0.41379310344827586,
+      "recall": 0.45569620253164556,
+      "f1": 0.43373493975903615,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.7382198952879581,
+      "recall": 0.6844660194174758,
+      "f1": 0.7103274559193955,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.4666666666666667,
+      "recall": 0.6086956521739131,
+      "f1": 0.5283018867924528,
+      "support": 23
+    }
+  },
+  "confusion_best": [
+    [
+      36,
+      41,
+      2
+    ],
+    [
+      51,
+      141,
+      14
+    ],
+    [
+      0,
+      9,
+      14
+    ]
+  ],
+  "macro_f1_all": {
+    "majority": 0.2672,
+    "tfidf_lr": 0.4348,
+    "sbert_lr": 0.486,
+    "bert_base": 0.5575,
+    "bert_improved": 0.5371
+  },
+  "accuracy_all": {
+    "majority": 0.6688,
+    "tfidf_lr": 0.539,
+    "sbert_lr": 0.5942,
+    "bert_base": 0.6201,
+    "bert_improved": 0.5877
+  },
+  "per_class_f1_all": {
+    "majority": {
+      "Clear Reply": 0.0,
+      "Ambivalent Reply": 0.8016,
+      "Clear Non-Reply": 0.0
+    },
+    "tfidf_lr": {
+      "Clear Reply": 0.2381,
+      "Ambivalent Reply": 0.6833,
+      "Clear Non-Reply": 0.383
+    },
+    "sbert_lr": {
+      "Clear Reply": 0.4686,
+      "Ambivalent Reply": 0.7037,
+      "Clear Non-Reply": 0.2857
+    },
+    "bert_base": {
+      "Clear Reply": 0.4337,
+      "Ambivalent Reply": 0.7103,
+      "Clear Non-Reply": 0.5283
+    },
+    "bert_improved": {
+      "Clear Reply": 0.4457,
+      "Ambivalent Reply": 0.6739,
+      "Clear Non-Reply": 0.4918
+    }
+  },
+  "length_analysis": [
+    {
+      "模型": "TF-IDF + LR",
+      "长度区间": "≤50 词",
+      "样本数": 39,
+      "Accuracy": 0.4615,
+      "Macro-F1": 0.4459
+    },
+    {
+      "模型": "TF-IDF + LR",
+      "长度区间": "51-150 词",
+      "样本数": 54,
+      "Accuracy": 0.4074,
+      "Macro-F1": 0.3316
+    },
+    {
+      "模型": "TF-IDF + LR",
+      "长度区间": "151-300 词",
+      "样本数": 63,
+      "Accuracy": 0.4286,
+      "Macro-F1": 0.3071
+    },
+    {
+      "模型": "TF-IDF + LR",
+      "长度区间": "＞300 词",
+      "样本数": 152,
+      "Accuracy": 0.6513,
+      "Macro-F1": 0.323
+    },
+    {
+      "模型": "句向量 + LR",
+      "长度区间": "≤50 词",
+      "样本数": 39,
+      "Accuracy": 0.4615,
+      "Macro-F1": 0.4481
+    },
+    {
+      "模型": "句向量 + LR",
+      "长度区间": "51-150 词",
+      "样本数": 54,
+      "Accuracy": 0.5,
+      "Macro-F1": 0.3964
+    },
+    {
+      "模型": "句向量 + LR",
+      "长度区间": "151-300 词",
+      "样本数": 63,
+      "Accuracy": 0.6032,
+      "Macro-F1": 0.5
+    },
+    {
+      "模型": "句向量 + LR",
+      "长度区间": "＞300 词",
+      "样本数": 152,
+      "Accuracy": 0.6579,
+      "Macro-F1": 0.408
+    },
+    {
+      "模型": "RoBERTa 基础微调",
+      "长度区间": "≤50 词",
+      "样本数": 39,
+      "Accuracy": 0.5641,
+      "Macro-F1": 0.5757
+    },
+    {
+      "模型": "RoBERTa 基础微调",
+      "长度区间": "51-150 词",
+      "样本数": 54,
+      "Accuracy": 0.6296,
+      "Macro-F1": 0.5675
+    },
+    {
+      "模型": "RoBERTa 基础微调",
+      "长度区间": "151-300 词",
+      "样本数": 63,
+      "Accuracy": 0.6349,
+      "Macro-F1": 0.5774
+    },
+    {
+      "模型": "RoBERTa 基础微调",
+      "长度区间": "＞300 词",
+      "样本数": 152,
+      "Accuracy": 0.625,
+      "Macro-F1": 0.4382
+    },
+    {
+      "模型": "RoBERTa 改进微调",
+      "长度区间": "≤50 词",
+      "样本数": 39,
+      "Accuracy": 0.641,
+      "Macro-F1": 0.6522
+    },
+    {
+      "模型": "RoBERTa 改进微调",
+      "长度区间": "51-150 词",
+      "样本数": 54,
+      "Accuracy": 0.5,
+      "Macro-F1": 0.4618
+    },
+    {
+      "模型": "RoBERTa 改进微调",
+      "长度区间": "151-300 词",
+      "样本数": 63,
+      "Accuracy": 0.5873,
+      "Macro-F1": 0.5271
+    },
+    {
+      "模型": "RoBERTa 改进微调",
+      "长度区间": "＞300 词",
+      "样本数": 152,
+      "Accuracy": 0.6053,
+      "Macro-F1": 0.4277
+    }
+  ],
+  "leakage_test_seen_interviews": 118,
+  "leakage_split": [
+    {
+      "模型": "TF-IDF + LR",
+      "测试子集": "训练时见过该场记者会",
+      "样本数": 118,
+      "Accuracy": 0.5254,
+      "Macro-F1": 0.4191
+    },
+    {
+      "模型": "TF-IDF + LR",
+      "测试子集": "完全未见过",
+      "样本数": 190,
+      "Accuracy": 0.5474,
+      "Macro-F1": 0.4415
+    },
+    {
+      "模型": "句向量 + LR",
+      "测试子集": "训练时见过该场记者会",
+      "样本数": 118,
+      "Accuracy": 0.661,
+      "Macro-F1": 0.5441
+    },
+    {
+      "模型": "句向量 + LR",
+      "测试子集": "完全未见过",
+      "样本数": 190,
+      "Accuracy": 0.5526,
+      "Macro-F1": 0.4511
+    },
+    {
+      "模型": "RoBERTa 基础微调",
+      "测试子集": "训练时见过该场记者会",
+      "样本数": 118,
+      "Accuracy": 0.5763,
+      "Macro-F1": 0.4834
+    },
+    {
+      "模型": "RoBERTa 基础微调",
+      "测试子集": "完全未见过",
+      "样本数": 190,
+      "Accuracy": 0.6474,
+      "Macro-F1": 0.5961
+    },
+    {
+      "模型": "RoBERTa 改进微调",
+      "测试子集": "训练时见过该场记者会",
+      "样本数": 118,
+      "Accuracy": 0.5763,
+      "Macro-F1": 0.4785
+    },
+    {
+      "模型": "RoBERTa 改进微调",
+      "测试子集": "完全未见过",
+      "样本数": 190,
+      "Accuracy": 0.5947,
+      "Macro-F1": 0.5626
+    }
+  ],
+  "oof_protocol": "GroupKFold(by group)",
+  "president_analysis": [
+    {
+      "发言人": "Barack Obama",
+      "模型": "TF-IDF + LR",
+      "样本数": 986,
+      "Accuracy": 0.6623,
+      "Macro-F1": 0.4419,
+      "Ambivalent占比": 0.6805
+    },
+    {
+      "发言人": "Barack Obama",
+      "模型": "句向量 + LR",
+      "样本数": 986,
+      "Accuracy": 0.5984,
+      "Macro-F1": 0.4925,
+      "Ambivalent占比": 0.6805
+    },
+    {
+      "发言人": "Donald J. Trump",
+      "模型": "TF-IDF + LR",
+      "样本数": 1282,
+      "Accuracy": 0.5772,
+      "Macro-F1": 0.526,
+      "Ambivalent占比": 0.5554
+    },
+    {
+      "发言人": "Donald J. Trump",
+      "模型": "句向量 + LR",
+      "样本数": 1282,
+      "Accuracy": 0.5445,
+      "Macro-F1": 0.5192,
+      "Ambivalent占比": 0.5554
+    },
+    {
+      "发言人": "George W. Bush",
+      "模型": "TF-IDF + LR",
+      "样本数": 693,
+      "Accuracy": 0.5224,
+      "Macro-F1": 0.4563,
+      "Ambivalent占比": 0.5671
+    },
+    {
+      "发言人": "George W. Bush",
+      "模型": "句向量 + LR",
+      "样本数": 693,
+      "Accuracy": 0.5714,
+      "Macro-F1": 0.534,
+      "Ambivalent占比": 0.5671
+    },
+    {
+      "发言人": "Joseph R. Biden",
+      "模型": "TF-IDF + LR",
+      "样本数": 395,
+      "Accuracy": 0.4937,
+      "Macro-F1": 0.3941,
+      "Ambivalent占比": 0.5215
+    },
+    {
+      "发言人": "Joseph R. Biden",
+      "模型": "句向量 + LR",
+      "样本数": 395,
+      "Accuracy": 0.4962,
+      "Macro-F1": 0.4452,
+      "Ambivalent占比": 0.5215
+    }
+  ],
+  "hardest_titles": [
+    {
+      "title": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1270",
+      "n": 38,
+      "accuracy": 0.2895
+    },
+    {
+      "title": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1262",
+      "n": 39,
+      "accuracy": 0.3077
+    },
+    {
+      "title": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jair-messias-bolsonaro-brazil",
+      "n": 19,
+      "accuracy": 0.3158
+    },
+    {
+      "title": "https://www.presidency.ucsb.edu/documents/the-presidents-new-conference-the-pentagon-arlington-virginia",
+      "n": 16,
+      "accuracy": 0.375
+    },
+    {
+      "title": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sauli-niinisto-finland-helsinki-finland",
+      "n": 16,
+      "accuracy": 0.4375
+    }
+  ],
+  "error_type_counts_sampled": {
+    "主题转移": 3,
+    "其他": 3,
+    "明确拒答被漏判": 3,
+    "部分回答被判为完全不回答": 3,
+    "长而空泛": 3,
+    "隐式回答": 3,
+    "高置信误判/标签边界模糊": 3
+  },
+  "error_type_distribution": {
+    "n_errors": 117,
+    "n_test": 308,
+    "distribution": {
+      "其他": 32,
+      "长而空泛": 32,
+      "高置信误判/标签边界模糊": 15,
+      "部分回答被判为完全不回答": 14,
+      "隐式回答": 11,
+      "主题转移": 7,
+      "明确拒答被漏判": 6
+    }
+  },
+  "tfidf_top_features": {
+    "Clear Reply": [
+      "yes",
+      "sep no",
+      "sep yes",
+      "no",
+      "sep sure",
+      "no not",
+      "we",
+      "follow up",
+      "not at",
+      "sep go",
+      "absolutely",
+      "so"
+    ],
+    "Ambivalent Reply": [
+      "and",
+      "this",
+      "believe",
+      "called",
+      "great",
+      "call",
+      "of all",
+      "political",
+      "sep okay",
+      "country",
+      "if you",
+      "that the"
+    ],
+    "Clear Non-Reply": [
+      "don know",
+      "sep don",
+      "don",
+      "question",
+      "you",
+      "what",
+      "to comment",
+      "know",
+      "talk about",
+      "not be",
+      "hear",
+      "sep you"
+    ]
+  }
+}

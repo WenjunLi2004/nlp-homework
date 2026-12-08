@@ -1,0 +1,34 @@
+[22:24:59] INFO tfidf | === 新一次运行 2026-09-09 22:24:59 ===
+[22:25:04] INFO tfidf | [多数类基线] test Macro-F1=0.3304 Acc=0.4935
+[22:25:10] INFO tfidf | TF-IDF 交叉验证网格搜索 耗时 5.47 s
+[22:25:10] INFO tfidf | 最佳配置 {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.5535, 'cv_macro_f1_std': 0.0225, 'cv_accuracy_mean': 0.5542}
+[22:25:10] INFO tfidf | TF-IDF 训练池重训 耗时 0.05 s
+[22:25:10] INFO tfidf | [TF-IDF+LR] test Macro-F1=0.6069 Acc=0.6071  (CV 0.5535±0.0225)
+[01:36:48] INFO tfidf | === 新一次运行 2026-09-10 01:36:48 ===
+[01:36:55] INFO tfidf | [多数类基线] test Macro-F1=0.3304 Acc=0.4935
+[01:37:01] INFO tfidf | TF-IDF 交叉验证网格搜索 耗时 6.16 s
+[01:37:01] INFO tfidf | 最佳配置 {'ngram_range': (1, 1), 'class_weight': None, 'C': 1.0, 'cv_macro_f1_mean': 0.5535, 'cv_macro_f1_std': 0.0225, 'cv_accuracy_mean': 0.5542}
+[01:37:01] INFO tfidf | TF-IDF 训练池重训 耗时 0.05 s
+[01:37:02] INFO tfidf | [TF-IDF+LR] test Macro-F1=0.6069 Acc=0.6071  (CV 0.5535±0.0225)
+[01:49:24] INFO tfidf | === 新一次运行 2026-09-10 01:49:24 ===
+[01:51:06] INFO tfidf | === 新一次运行 2026-09-10 01:51:06 ===
+[01:53:38] INFO tfidf | === 新一次运行 2026-09-10 01:53:38 ===
+[01:56:41] INFO tfidf | === 新一次运行 2026-09-10 01:56:41 ===
+[01:56:46] INFO tfidf | [多数类基线] test Macro-F1=0.2672 Acc=0.6688
+[01:57:39] INFO tfidf | TF-IDF 交叉验证网格搜索 耗时 52.78 s
+[01:57:39] INFO tfidf | 最佳配置 {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.4875, 'cv_macro_f1_std': 0.0324, 'cv_accuracy_mean': 0.5811}
+[01:57:41] INFO tfidf | TF-IDF 训练池重训 耗时 1.55 s
+[01:57:41] INFO tfidf | [TF-IDF+LR] test Macro-F1=0.4348 Acc=0.5390  (CV 0.4875±0.0324)
+[01:58:55] INFO tfidf | === 新一次运行 2026-09-10 01:58:55 ===
+[01:58:59] INFO tfidf | [多数类基线] test Macro-F1=0.2672 Acc=0.6688
+[01:59:53] INFO tfidf | TF-IDF 交叉验证网格搜索 耗时 53.31 s
+[01:59:53] INFO tfidf | 最佳配置 {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.4875, 'cv_macro_f1_std': 0.0324, 'cv_accuracy_mean': 0.5811}
+[01:59:55] INFO tfidf | TF-IDF 训练池重训 耗时 1.55 s
+[01:59:55] INFO tfidf | [TF-IDF+LR] test Macro-F1=0.4348 Acc=0.5390  (CV 0.4875±0.0324)
+[02:01:14] INFO tfidf | === 新一次运行 2026-09-10 02:01:14 ===
+[02:01:18] INFO tfidf | [多数类基线] test Macro-F1=0.2672 Acc=0.6688
+[02:02:10] INFO tfidf | TF-IDF 交叉验证网格搜索 耗时 50.84 s
+[02:02:10] INFO tfidf | 最佳配置 {'ngram_range': (1, 2), 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1_mean': 0.4875, 'cv_macro_f1_std': 0.0324, 'cv_accuracy_mean': 0.5811}
+[02:02:11] INFO tfidf | TF-IDF 训练池重训 耗时 1.48 s
+[02:02:11] INFO tfidf | [TF-IDF+LR] test Macro-F1=0.4348 Acc=0.5390  (CV 0.4875±0.0324)
+[02:03:18] INFO tfidf | === 新一次运行 2026-09-10 02:03:18 ===

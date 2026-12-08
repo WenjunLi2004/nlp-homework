@@ -1,0 +1,428 @@
+{
+  "cv_protocol": "GroupKFold(by group)",
+  "trials": [
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.4875,
+      "cv_macro_f1_std": 0.0324,
+      "cv_accuracy_mean": 0.5811,
+      "cv_fold_scores": [
+        0.474,
+        0.5122,
+        0.4673,
+        0.4471,
+        0.5368
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.4859,
+      "cv_macro_f1_std": 0.0254,
+      "cv_accuracy_mean": 0.573,
+      "cv_fold_scores": [
+        0.467,
+        0.5093,
+        0.4799,
+        0.4528,
+        0.5205
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.4775,
+      "cv_macro_f1_std": 0.0414,
+      "cv_accuracy_mean": 0.5885,
+      "cv_fold_scores": [
+        0.4639,
+        0.5309,
+        0.4471,
+        0.4251,
+        0.5204
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.4654,
+      "cv_macro_f1_std": 0.0343,
+      "cv_accuracy_mean": 0.5277,
+      "cv_fold_scores": [
+        0.4143,
+        0.5083,
+        0.4634,
+        0.4442,
+        0.4966
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.465,
+      "cv_macro_f1_std": 0.0389,
+      "cv_accuracy_mean": 0.5295,
+      "cv_fold_scores": [
+        0.4363,
+        0.4997,
+        0.4358,
+        0.4295,
+        0.5235
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.4592,
+      "cv_macro_f1_std": 0.0351,
+      "cv_accuracy_mean": 0.5349,
+      "cv_fold_scores": [
+        0.436,
+        0.4755,
+        0.4323,
+        0.4309,
+        0.5212
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.415,
+      "cv_macro_f1_std": 0.0306,
+      "cv_accuracy_mean": 0.5834,
+      "cv_fold_scores": [
+        0.3959,
+        0.4555,
+        0.3944,
+        0.3809,
+        0.4482
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "cv_macro_f1_mean": 0.3959,
+      "cv_macro_f1_std": 0.0237,
+      "cv_accuracy_mean": 0.6165,
+      "cv_fold_scores": [
+        0.3991,
+        0.4281,
+        0.3743,
+        0.3646,
+        0.4133
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.3664,
+      "cv_macro_f1_std": 0.0163,
+      "cv_accuracy_mean": 0.6099,
+      "cv_fold_scores": [
+        0.3653,
+        0.3948,
+        0.345,
+        0.3591,
+        0.3679
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 1.0,
+      "cv_macro_f1_mean": 0.3347,
+      "cv_macro_f1_std": 0.0154,
+      "cv_accuracy_mean": 0.6135,
+      "cv_fold_scores": [
+        0.3616,
+        0.3253,
+        0.3178,
+        0.3277,
+        0.3412
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.3253,
+      "cv_macro_f1_std": 0.0087,
+      "cv_accuracy_mean": 0.6093,
+      "cv_fold_scores": [
+        0.3309,
+        0.333,
+        0.3146,
+        0.3329,
+        0.3148
+      ]
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 0.5,
+      "cv_macro_f1_mean": 0.299,
+      "cv_macro_f1_std": 0.0094,
+      "cv_accuracy_mean": 0.6058,
+      "cv_fold_scores": [
+        0.3129,
+        0.2959,
+        0.2841,
+        0.299,
+        0.303
+      ]
+    }
+  ],
+  "best": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "class_weight": "balanced",
+    "C": 1.0,
+    "cv_macro_f1_mean": 0.4875,
+    "cv_macro_f1_std": 0.0324,
+    "cv_accuracy_mean": 0.5811,
+    "cv_fold_scores": [
+      0.474,
+      0.5122,
+      0.4673,
+      0.4471,
+      0.5368
+    ]
+  },
+  "vector_dim": 120789,
+  "top_features": {
+    "Clear Reply": [
+      {
+        "feature": "yes",
+        "weight": 2.7734
+      },
+      {
+        "feature": "sep no",
+        "weight": 2.642
+      },
+      {
+        "feature": "sep yes",
+        "weight": 1.8857
+      },
+      {
+        "feature": "no",
+        "weight": 1.4787
+      },
+      {
+        "feature": "sep sure",
+        "weight": 1.1949
+      },
+      {
+        "feature": "no not",
+        "weight": 0.9959
+      },
+      {
+        "feature": "we",
+        "weight": 0.6646
+      },
+      {
+        "feature": "follow up",
+        "weight": 0.6457
+      },
+      {
+        "feature": "not at",
+        "weight": 0.6351
+      },
+      {
+        "feature": "sep go",
+        "weight": 0.6259
+      },
+      {
+        "feature": "absolutely",
+        "weight": 0.6247
+      },
+      {
+        "feature": "so",
+        "weight": 0.6053
+      },
+      {
+        "feature": "did",
+        "weight": 0.6023
+      },
+      {
+        "feature": "more",
+        "weight": 0.5989
+      },
+      {
+        "feature": "no we",
+        "weight": 0.5848
+      }
+    ],
+    "Ambivalent Reply": [
+      {
+        "feature": "and",
+        "weight": 0.7354
+      },
+      {
+        "feature": "this",
+        "weight": 0.6728
+      },
+      {
+        "feature": "believe",
+        "weight": 0.6588
+      },
+      {
+        "feature": "called",
+        "weight": 0.6302
+      },
+      {
+        "feature": "great",
+        "weight": 0.6262
+      },
+      {
+        "feature": "call",
+        "weight": 0.6067
+      },
+      {
+        "feature": "of all",
+        "weight": 0.6038
+      },
+      {
+        "feature": "political",
+        "weight": 0.5815
+      },
+      {
+        "feature": "sep okay",
+        "weight": 0.566
+      },
+      {
+        "feature": "country",
+        "weight": 0.5635
+      },
+      {
+        "feature": "if you",
+        "weight": 0.5621
+      },
+      {
+        "feature": "that the",
+        "weight": 0.5445
+      },
+      {
+        "feature": "first",
+        "weight": 0.53
+      },
+      {
+        "feature": "do you",
+        "weight": 0.5266
+      },
+      {
+        "feature": "yes please",
+        "weight": 0.5227
+      }
+    ],
+    "Clear Non-Reply": [
+      {
+        "feature": "don know",
+        "weight": 2.3829
+      },
+      {
+        "feature": "sep don",
+        "weight": 1.7686
+      },
+      {
+        "feature": "don",
+        "weight": 1.635
+      },
+      {
+        "feature": "question",
+        "weight": 1.4224
+      },
+      {
+        "feature": "you",
+        "weight": 1.2127
+      },
+      {
+        "feature": "what",
+        "weight": 1.0376
+      },
+      {
+        "feature": "to comment",
+        "weight": 1.0233
+      },
+      {
+        "feature": "know",
+        "weight": 1.0231
+      },
+      {
+        "feature": "talk about",
+        "weight": 0.9829
+      },
+      {
+        "feature": "not be",
+        "weight": 0.9557
+      },
+      {
+        "feature": "hear",
+        "weight": 0.9128
+      },
+      {
+        "feature": "sep you",
+        "weight": 0.9089
+      },
+      {
+        "feature": "comment on",
+        "weight": 0.9081
+      },
+      {
+        "feature": "not going",
+        "weight": 0.8994
+      },
+      {
+        "feature": "questions",
+        "weight": 0.8844
+      }
+    ]
+  }
+}

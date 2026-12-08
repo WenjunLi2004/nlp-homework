@@ -1,0 +1,49 @@
+{
+  "model": "transfer_zeroshot",
+  "split": "test",
+  "accuracy": 0.6006493506493507,
+  "macro_precision": 0.6997367266344888,
+  "macro_recall": 0.5959851551956815,
+  "macro_f1": 0.5385346245203728,
+  "weighted_f1": 0.5407333758877703,
+  "per_class": {
+    "Entailment": {
+      "precision": 0.8372093023255814,
+      "recall": 0.23684210526315788,
+      "f1": 0.36923076923076925,
+      "support": 152
+    },
+    "Not Entailment": {
+      "precision": 0.5622641509433962,
+      "recall": 0.9551282051282052,
+      "f1": 0.7078384798099763,
+      "support": 156
+    }
+  },
+  "confusion_matrix": [
+    [
+      36,
+      116
+    ],
+    [
+      7,
+      149
+    ]
+  ],
+  "labels": [
+    "Entailment",
+    "Not Entailment"
+  ],
+  "report_text": "                precision    recall  f1-score   support\n\n    Entailment     0.8372    0.2368    0.3692       152\nNot Entailment     0.5623    0.9551    0.7078       156\n\n      accuracy                         0.6006       308\n     macro avg     0.6997    0.5960    0.5385       308\n  weighted avg     0.6980    0.6006    0.5407       308\n",
+  "meta": {
+    "source_task": "qevasion",
+    "source_checkpoint": "/Users/wenjun/Library/CloudStorage/OneDrive-个人(2)/Course/自然语言处理/Experiment/code/outputs/cache/bert_improved_qevasion.pt",
+    "label_projection": {
+      "Clear Reply": "Entailment",
+      "Ambivalent Reply": "Not Entailment",
+      "Clear Non-Reply": "Not Entailment"
+    },
+    "trained_on_target": false,
+    "inference_seconds": 3.62
+  }
+}

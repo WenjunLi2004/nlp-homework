@@ -1,0 +1,127 @@
+{
+  "task": "qnli",
+  "data_report": {
+    "task": "qnli",
+    "hf_path": "nyu-mll/glue",
+    "hf_name": "qnli",
+    "accessed": "2026-09-10",
+    "labels": [
+      "Entailment",
+      "Not Entailment"
+    ],
+    "label_map": {
+      "0": "Entailment",
+      "1": "Not Entailment"
+    },
+    "field_mapping": {
+      "text_a": "question (问题 question)",
+      "text_b": "sentence (候选句 sentence)",
+      "label": "label",
+      "group": "(无)"
+    },
+    "split_val_strategy": "StratifiedShuffleSplit",
+    "val_ratio": 0.2,
+    "seed": 42,
+    "raw_audit": [
+      {
+        "split": "train",
+        "n_raw": 3448,
+        "empty_text_a": 0,
+        "empty_text_b": 0,
+        "null_label": 0,
+        "unmapped_label": [],
+        "dup_pairs": 0,
+        "dup_groups": 0,
+        "dup_groups_label_conflict": 0,
+        "len_a_mean_chars": 57.9,
+        "len_b_mean_chars": 165.2,
+        "len_a_mean_words": 9.8,
+        "len_b_mean_words": 26.5,
+        "n_groups": 0
+      },
+      {
+        "split": "test",
+        "n_raw": 308,
+        "empty_text_a": 0,
+        "empty_text_b": 0,
+        "null_label": 0,
+        "unmapped_label": [],
+        "dup_pairs": 0,
+        "dup_groups": 0,
+        "dup_groups_label_conflict": 0,
+        "len_a_mean_chars": 58.5,
+        "len_b_mean_chars": 176.9,
+        "len_a_mean_words": 10.0,
+        "len_b_mean_words": 28.4,
+        "n_groups": 0
+      }
+    ],
+    "final_sizes": {
+      "train": 2758,
+      "val": 690,
+      "test": 308
+    },
+    "label_distribution": {
+      "train": {
+        "Entailment": 1379,
+        "Not Entailment": 1379
+      },
+      "val": {
+        "Entailment": 345,
+        "Not Entailment": 345
+      },
+      "test": {
+        "Entailment": 152,
+        "Not Entailment": 156
+      }
+    },
+    "group_leakage_check": {
+      "train∩val": 0,
+      "train∩test": 0,
+      "val∩test": 0,
+      "train∩val(问答对)": 0,
+      "train∩test(问答对)": 0,
+      "val∩test(问答对)": 0
+    }
+  },
+  "length_stat": {
+    "question_words": {
+      "count": 3448.0,
+      "mean": 9.85,
+      "std": 3.51,
+      "min": 3.0,
+      "25%": 7.0,
+      "50%": 9.0,
+      "75%": 12.0,
+      "max": 32.0
+    },
+    "answer_words": {
+      "count": 3448.0,
+      "mean": 26.51,
+      "std": 13.48,
+      "min": 3.0,
+      "25%": 18.0,
+      "50%": 24.5,
+      "75%": 33.0,
+      "max": 337.0
+    },
+    "answer_words_by_label": {
+      "Entailment": {
+        "count": 1724,
+        "mean": 27.04,
+        "median": 25.0
+      },
+      "Not Entailment": {
+        "count": 1724,
+        "mean": 25.97,
+        "median": 24.0
+      }
+    },
+    "answer_over_256_words_ratio": 0.0003
+  },
+  "group_stat": {},
+  "figures": [
+    "/Users/wenjun/Library/CloudStorage/OneDrive-个人(2)/Course/自然语言处理/Experiment/code/outputs/figures/fig_label_distribution_qnli.png",
+    "/Users/wenjun/Library/CloudStorage/OneDrive-个人(2)/Course/自然语言处理/Experiment/code/outputs/figures/fig_length_distribution_qnli.png"
+  ]
+}

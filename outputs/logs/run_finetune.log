@@ -1,0 +1,5 @@
+[17:19:27] INFO run_finetune | === 基础微调（三种子）===
+[18:42:11] INFO run_finetune | === 改进微调（三种子）===
+[20:24:11] INFO run_finetune | === 单项改进消融（单种子）===
+[22:24:00] INFO run_finetune | 全部微调实验完成
+[14:36:45] INFO run_finetune | === 新一次运行 2026-09-10 14:36:45 ===
