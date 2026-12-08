@@ -1,0 +1,44 @@
+{
+  "train": {
+    "split": "train",
+    "rows": 2710,
+    "fine_counts": {
+      "Explicit": 837,
+      "Implicit": 383,
+      "General": 282,
+      "Partial/half-answer": 53,
+      "Dodging": 562,
+      "Deflection": 307,
+      "Declining to answer": 120,
+      "Claims ignorance": 97,
+      "Clarification": 69
+    },
+    "absent_fine_labels": [],
+    "parent_counts": {
+      "Clear Reply": 837,
+      "Ambivalent Reply": 1587,
+      "Clear Non-Reply": 286
+    }
+  },
+  "val": {
+    "split": "val",
+    "rows": 646,
+    "fine_counts": {
+      "Explicit": 190,
+      "Implicit": 91,
+      "General": 89,
+      "Partial/half-answer": 21,
+      "Dodging": 123,
+      "Deflection": 71,
+      "Declining to answer": 19,
+      "Claims ignorance": 21,
+      "Clarification": 21
+    },
+    "absent_fine_labels": [],
+    "parent_counts": {
+      "Clear Reply": 190,
+      "Ambivalent Reply": 395,
+      "Clear Non-Reply": 61
+    }
+  }
+}

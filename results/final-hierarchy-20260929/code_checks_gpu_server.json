@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "checks": {
+    "parent_matrix_one_hot": {
+      "passed": true,
+      "detail": ""
+    },
+    "aggregate_sums_to_one": {
+      "passed": true,
+      "detail": "最大偏差 4.44e-16"
+    },
+    "hard_path_vs_aggregate_can_differ": {
+      "passed": true,
+      "detail": "硬路径 Clear Reply，聚合 Ambivalent Reply"
+    },
+    "random_disagreement_exists": {
+      "passed": true,
+      "detail": "随机概率下两种父类不同的比例 0.222"
+    },
+    "selection_uses_coarse_not_fine": {
+      "passed": true,
+      "detail": "九类最优为第 1 轮，三类最优为第 2 轮，规则选择第 2 轮"
+    },
+    "tie_keeps_first_epoch_and_stops": {
+      "passed": true,
+      "detail": ""
+    },
+    "train_taxonomy_consistent": {
+      "passed": true,
+      "detail": "{\"Explicit\": 837, \"Implicit\": 383, \"General\": 282, \"Partial/half-answer\": 53, \"Dodging\": 562, \"Deflection\": 307, \"Declining to answer\": 120, \"Claims ignorance\": 97, \"Clarification\": 69}"
+    },
+    "taxonomy_errors_raise": {
+      "passed": true,
+      "detail": "未知、冲突、缺失三种情况均报错"
+    },
+    "test_gold_rejected_in_training": {
+      "passed": true,
+      "detail": "带金标字段的测试集在训练前被拒绝"
+    },
+    "changing_test_gold_changes_nothing": {
+      "passed": true,
+      "detail": "最佳轮次 1，检查点摘要相同=True"
+    },
+    "C_best_epoch_follows_coarse_rule": {
+      "passed": true,
+      "detail": ""
+    },
+    "nine_dim_output_without_a_train_class": {
+      "passed": true,
+      "detail": "训练子集不含 Clarification，B 辅助头与 C 主头仍输出九列"
+    },
+    "saved_probabilities_sum_to_one": {
+      "passed": true,
+      "detail": ""
+    },
+    "abc_same_sample_identity_and_order": {
+      "passed": true,
+      "detail": ""
+    },
+    "no_gold_columns_in_test_outputs": {
+      "passed": true,
+      "detail": ""
+    }
+  }
+}

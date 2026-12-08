@@ -1,0 +1,121 @@
+{
+  "group": "A",
+  "seed": 20240101,
+  "device": "cuda",
+  "precision": "bfloat16",
+  "hyper": {
+    "model_name": "roberta-base",
+    "model_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "tokenizer_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "input": "<s> question </s></s> interview_answer </s>（句对）",
+    "max_length": 256,
+    "truncation": "longest_first",
+    "lowercase": false,
+    "class_weighted": false,
+    "head_tail": false,
+    "optimizer": "AdamW",
+    "lr": 2e-05,
+    "batch_size": 16,
+    "eval_batch_size": 64,
+    "max_epochs": 4,
+    "patience": 2,
+    "warmup_ratio": 0.1,
+    "scheduler": "linear warmup + linear decay",
+    "weight_decay": 0.01,
+    "no_decay_params": "bias 与名字含 LayerNorm 的参数",
+    "dropout": 0.1,
+    "max_grad_norm": 1.0,
+    "aux_weight": 0.3,
+    "pooling": "首位置（<s>）表示 → dropout → 线性头",
+    "precision": "CUDA 上以 bf16 autocast 训练与推理（设备不支持 bf16 时退回 fp16 + GradScaler）；非 CUDA 设备为 fp32",
+    "train_shuffle": "DataLoader shuffle，随机源由 set_seed 固定",
+    "pythonhashseed": 42
+  },
+  "rows": {
+    "train": 2710,
+    "val": 646,
+    "test": 308
+  },
+  "coarse_labels": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "fine_labels": [
+    "Explicit",
+    "Implicit",
+    "General",
+    "Partial/half-answer",
+    "Dodging",
+    "Deflection",
+    "Declining to answer",
+    "Claims ignorance",
+    "Clarification"
+  ],
+  "parent_index": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.942297,
+      "loss_coarse": 0.942297,
+      "loss_fine": 0.0,
+      "val_coarse_macro_f1": 0.312648,
+      "val_coarse_accuracy": 0.599071,
+      "elapsed_s": 13.7,
+      "decision": "best"
+    },
+    {
+      "epoch": 2,
+      "loss": 0.820104,
+      "loss_coarse": 0.820104,
+      "loss_fine": 0.0,
+      "val_coarse_macro_f1": 0.5774,
+      "val_coarse_accuracy": 0.693498,
+      "elapsed_s": 27.7,
+      "decision": "best"
+    },
+    {
+      "epoch": 3,
+      "loss": 0.656527,
+      "loss_coarse": 0.656527,
+      "loss_fine": 0.0,
+      "val_coarse_macro_f1": 0.5911,
+      "val_coarse_accuracy": 0.682663,
+      "elapsed_s": 41.5,
+      "decision": "best"
+    },
+    {
+      "epoch": 4,
+      "loss": 0.522388,
+      "loss_coarse": 0.522388,
+      "loss_fine": 0.0,
+      "val_coarse_macro_f1": 0.592165,
+      "val_coarse_accuracy": 0.648607,
+      "elapsed_s": 55.5,
+      "decision": "best"
+    }
+  ],
+  "best_epoch": 4,
+  "best_val_coarse_macro_f1": 0.592165,
+  "stopped_epoch": 4,
+  "train_seconds": 55.8,
+  "total_seconds": 60.9,
+  "peak_vram_gib": 3.7,
+  "n_params": 124647939,
+  "best_state_digest": "e2c9aa6580e6a88ce66ac4a55a1b96b6e1944de9b85283cd8d072e49060fd7b5",
+  "files": {
+    "val_predictions.csv": "fd0fcd42086c3070fb50bd34bfcbfee3f13a508d53c2c33aeb43e888508bb27c",
+    "test_predictions.csv": "b49ec717fd6b2bb09a92f7c09df5e4ad0d411d83ce341b4e92c56eec8b8f0113",
+    "checkpoint.pt": "3d08bfbd426f96face4fe2b7e23f0225c6588184aa8d9c0e25d450ddf18a8293"
+  }
+}

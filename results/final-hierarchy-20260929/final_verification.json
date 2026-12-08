@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "run": "/Users/wenjun/Documents/GitHub/nlp-homework-final/runs/final-hierarchy-20260929",
+  "jobs_checked": 9,
+  "problems": [],
+  "checkpoint_hash_source": {
+    "A_seed42": "服务器侧 sha256（本机未下载）",
+    "A_seed2023": "服务器侧 sha256（本机未下载）",
+    "A_seed20240101": "服务器侧 sha256（本机未下载）",
+    "B_seed42": "服务器侧 sha256（本机未下载）",
+    "B_seed2023": "服务器侧 sha256（本机未下载）",
+    "B_seed20240101": "服务器侧 sha256（本机未下载）",
+    "C_seed42": "服务器侧 sha256（本机未下载）",
+    "C_seed2023": "服务器侧 sha256（本机未下载）",
+    "C_seed20240101": "服务器侧 sha256（本机未下载）"
+  },
+  "recomputed_test_macro_f1": {
+    "A": [
+      0.553554,
+      0.510643,
+      0.562998
+    ],
+    "B": [
+      0.518145,
+      0.588746,
+      0.582806
+    ],
+    "C": [
+      0.552895,
+      0.500221,
+      0.54149
+    ]
+  },
+  "official_revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c"
+}

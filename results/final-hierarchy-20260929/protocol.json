@@ -1,0 +1,139 @@
+{
+  "title": "问答回避检测的标签层级监督：A/B/C 三组对照",
+  "groups": {
+    "A": {
+      "name": "扁平三分类",
+      "loss": "CE3",
+      "main_labels": "coarse",
+      "aux_labels": null,
+      "coarse_decoding": "argmax softmax(main3)"
+    },
+    "B": {
+      "name": "粗细粒度多任务",
+      "loss": "CE3 + 0.3*CE9",
+      "main_labels": "coarse",
+      "aux_labels": "fine",
+      "coarse_decoding": "argmax softmax(main3)；九类辅助头只用于诊断"
+    },
+    "C": {
+      "name": "九分类后聚合",
+      "loss": "CE9",
+      "main_labels": "fine",
+      "aux_labels": null,
+      "coarse_decoding": "argmax sum_by_parent(softmax(main9))"
+    }
+  },
+  "seeds": [
+    42,
+    2023,
+    20240101
+  ],
+  "hyperparameters": {
+    "model_name": "roberta-base",
+    "model_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "tokenizer_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "input": "<s> question </s></s> interview_answer </s>（句对）",
+    "max_length": 256,
+    "truncation": "longest_first",
+    "lowercase": false,
+    "class_weighted": false,
+    "head_tail": false,
+    "optimizer": "AdamW",
+    "lr": 2e-05,
+    "batch_size": 16,
+    "eval_batch_size": 64,
+    "max_epochs": 4,
+    "patience": 2,
+    "warmup_ratio": 0.1,
+    "scheduler": "linear warmup + linear decay",
+    "weight_decay": 0.01,
+    "no_decay_params": "bias 与名字含 LayerNorm 的参数",
+    "dropout": 0.1,
+    "max_grad_norm": 1.0,
+    "aux_weight": 0.3,
+    "pooling": "首位置（<s>）表示 → dropout → 线性头",
+    "precision": "CUDA 上以 bf16 autocast 训练与推理（设备不支持 bf16 时退回 fp16 + GradScaler）；非 CUDA 设备为 fp32",
+    "train_shuffle": "DataLoader shuffle，随机源由 set_seed 固定",
+    "pythonhashseed": 42
+  },
+  "selection": {
+    "metric": "三类验证集 Macro-F1（C 先把九类验证概率按父类聚合再评分）",
+    "tie_break": "严格大于才更新，同分保留先出现的轮次",
+    "early_stopping": "当前轮次与最佳轮次之差 ≥ patience 时停止",
+    "test_usage": "模型冻结后只做推理；训练与选模阶段的测试集不带任何金标字段"
+  },
+  "coarse_labels": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "fine_labels": [
+    "Explicit",
+    "Implicit",
+    "General",
+    "Partial/half-answer",
+    "Dodging",
+    "Deflection",
+    "Declining to answer",
+    "Claims ignorance",
+    "Clarification"
+  ],
+  "parent": {
+    "Explicit": "Clear Reply",
+    "Implicit": "Ambivalent Reply",
+    "General": "Ambivalent Reply",
+    "Partial/half-answer": "Ambivalent Reply",
+    "Dodging": "Ambivalent Reply",
+    "Deflection": "Ambivalent Reply",
+    "Declining to answer": "Clear Non-Reply",
+    "Claims ignorance": "Clear Non-Reply",
+    "Clarification": "Clear Non-Reply"
+  },
+  "parent_index": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+  ],
+  "taxonomy_source": "Thomas et al., 2024, Findings of EMNLP, Appendix Table 4 (Clear Reply: Explicit; Ambivalent Reply: Implicit, General, Partial, Dodging, Deflection; Clear Non-Reply: Declining to answer, Claims ignorance, Clarification)",
+  "data": {
+    "dataset": "ailsntua/QEvasion",
+    "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+    "sizes": {
+      "train": 2710,
+      "val": 646,
+      "test": 308
+    },
+    "split_sha256": {
+      "train": "501709d18956f9cee17a60cc13906b10d4faeb6478f1128cf970b3174844d531",
+      "val": "2ec9bf5fc52e0ce83bb0300c6f7fa764abea4a87d871ebd5a43b3d08d7275fc0",
+      "test": "2ee93687290fe424861a1bbf961a298cf6be56dfe135b94da6b4813ed12a81f3"
+    },
+    "note": "官方测试集没有 evasion_label，九类指标只能在验证集上报告，而该验证集同时用于选模",
+    "reference_report_sha256": "f96286793f94511507aed9ad171a90af5a685cf480a99c3ac711910764f45fa7"
+  },
+  "outputs": {
+    "per_run": [
+      "record.json（配置、逐轮记录、最佳轮次、耗时）",
+      "checkpoint.pt（最佳检查点）",
+      "val_predictions.csv / test_predictions.csv（样本 ID、url、预测与全部概率）"
+    ],
+    "B_extra": "两个头的全部概率：p_main3 与 p_aux9",
+    "C_extra": "九类概率 p_fine9 与按父类聚合的 p_agg3"
+  },
+  "source_sha256": {
+    "src/final_protocol.py": "7c57f5196906dc28b2441ae66e61b77ea2b1a51e7671625dbe8309ee8c79dc61",
+    "src/final_hierarchy.py": "18a14cc061e51dc1e577b7ce01c8cb1d0ff242af90bb7bdf9aceeefc75a9b875",
+    "src/run_final_hierarchy.py": "c85fbca62b587b9173dadb9c6682cd64fb7567d41948b2e337fb5e19adaa7a5b",
+    "src/model_bert.py": "d686714d4b33161c4280e821a2c0080d9d85693b49e86ccc472b302b6a92a874",
+    "src/data.py": "bd2730895382edae159041b5de19666d462c8ad3a14e76ab5618da92cf857c08",
+    "src/adapters.py": "3250114d5fee3bc9f77d75a25c58278900efcecbb40999db74c26316af65e017",
+    "src/common.py": "13db48e50d133d80e8aae9d8eb3fac0cd9e42cad50e7927573f8bfcc88dc0cfd",
+    "src/evaluate.py": "76dc032b044877b1a3d34bdf3738a3cf1ea119a7fca48c18351f4663a2233cea"
+  }
+}

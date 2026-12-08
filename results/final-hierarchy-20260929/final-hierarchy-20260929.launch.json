@@ -1,0 +1,8 @@
+{"purpose": "期末大作业正式九次训练（A/B/C 各三个种子），在任何正式结果产生之前登记",
+ "registered_at": "2026-09-29T02:04:45+08:00",
+ "code_commit": "202921c（final-hierarchy 分支）", "bundle_sha256_prefix": "633bf124cab72e64",
+ "protocol_sha256": "0d0ef5c1d707c32b1d7e9ba96db39c1615f7fd5dcf2f0954626fb38e4f046ddb",
+ "output_dir": "runs/final-hierarchy-20260929", "server": "AutoDL 克隆实例，RTX 4080 SUPER 32GB，驱动 595.71.05",
+ "python_env": "/root/autodl-tmp/nlp-homework/.venv（与 2026-09-28 GPU 复现相同的环境）",
+ "command": "bash run_formal.sh",
+ "preflight": ["runs/code_checks_gpu_server.json：15 项检查全部通过", "runs/smoke-gpu-20260929：CUDA bf16 冒烟九个任务完成（不计入正式结果）"]}

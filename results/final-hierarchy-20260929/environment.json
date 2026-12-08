@@ -1,0 +1,21 @@
+{
+  "python": "3.13.15",
+  "platform": "Linux-5.15.0-25-generic-x86_64-with-glibc2.35",
+  "hostname": "autodl-container-fthw8lcwgd-418fb634",
+  "cpu_count": 128,
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "cudnn": 92400,
+  "transformers": "5.16.1",
+  "datasets": "5.0.1",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.9.0",
+  "cuda_available": true,
+  "pythonhashseed": "42",
+  "hf_offline": "1",
+  "omp_threads": "16",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "bf16_supported": true,
+  "gpu_memory_gib": 31.5,
+  "driver": "595.71.05"
+}

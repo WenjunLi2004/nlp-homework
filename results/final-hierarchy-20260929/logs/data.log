@@ -1,0 +1,5 @@
+[02:04:50] INFO data | === 新一次运行 2026-09-29 02:04:50 ===
+[02:04:50] INFO data | 加载任务 qevasion (ailsntua/QEvasion)
+[02:04:51] INFO data |   清洗 qevasion: 3448 -> 3356 条
+[02:04:51] INFO data |   清洗 qevasion: 308 -> 308 条
+[02:04:51] INFO data |   划分验证集 GroupShuffleSplit(by group): train=2710 val=646

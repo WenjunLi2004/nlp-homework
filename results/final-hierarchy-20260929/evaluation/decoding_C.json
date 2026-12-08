@@ -1,0 +1,29 @@
+{
+  "note": "选模与正式结果都用聚合解码；硬路径只作诊断",
+  "rows": [
+    {
+      "seed": 42,
+      "disagreement_rate": 0.418831,
+      "aggregated_macro_f1": 0.5528946410471888,
+      "hard_path_macro_f1": 0.5059921796413526,
+      "aggregated_accuracy": 0.7012987012987013,
+      "hard_path_accuracy": 0.525974025974026
+    },
+    {
+      "seed": 2023,
+      "disagreement_rate": 0.295455,
+      "aggregated_macro_f1": 0.5002211602854002,
+      "hard_path_macro_f1": 0.5167700945626478,
+      "aggregated_accuracy": 0.6883116883116883,
+      "hard_path_accuracy": 0.5746753246753247
+    },
+    {
+      "seed": 20240101,
+      "disagreement_rate": 0.243506,
+      "aggregated_macro_f1": 0.5414904686482856,
+      "hard_path_macro_f1": 0.46893277793099636,
+      "aggregated_accuracy": 0.6688311688311688,
+      "hard_path_accuracy": 0.525974025974026
+    }
+  ]
+}

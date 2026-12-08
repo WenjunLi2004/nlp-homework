@@ -1,0 +1,38 @@
+{
+  "rules": {
+    "R1": "九个模型全部判错；每个金标类别取样本行号最小的一条",
+    "R2": "A 三个种子全对、C 三个种子全错；取样本行号最小的一条",
+    "R3": "A 三个种子全错、C 三个种子全对；取样本行号最小的一条",
+    "R4": "A 三个种子全错、B 三个种子全对；取样本行号最小的一条",
+    "R5": "B 主头三个种子全错且硬路径三个种子都不一致；取主头最大概率三种子均值最高的一条"
+  },
+  "candidate_counts": {
+    "all_nine_wrong": 41,
+    "A_right_C_wrong": 0,
+    "A_wrong_C_right": 1,
+    "A_wrong_B_right": 0,
+    "B_right_A_wrong": 0
+  },
+  "selected": [
+    {
+      "rule": "R1",
+      "sample_id": "qevasion:test:11"
+    },
+    {
+      "rule": "R1",
+      "sample_id": "qevasion:test:57"
+    },
+    {
+      "rule": "R1",
+      "sample_id": "qevasion:test:32"
+    },
+    {
+      "rule": "R3",
+      "sample_id": "qevasion:test:299"
+    },
+    {
+      "rule": "R5",
+      "sample_id": "qevasion:test:30"
+    }
+  ]
+}

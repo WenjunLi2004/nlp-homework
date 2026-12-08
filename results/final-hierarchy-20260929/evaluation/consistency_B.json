@@ -1,0 +1,1173 @@
+{
+  "definitions": {
+    "hard": "argmax(p_main3) == parent(argmax(p_aux9))",
+    "aggregated": "argmax(p_main3) == argmax(sum_by_parent(p_aux9))"
+  },
+  "prespecified_direction": "一致子组错误率更低（一致性作为可靠性信号）；方向在验证集上检查，测试集不反转",
+  "val_error_gap_by_seed": {
+    "hard": [
+      -0.006973,
+      -0.012536,
+      -0.088329
+    ],
+    "aggregated": [
+      0.172919,
+      0.192308,
+      0.150485
+    ]
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "split": "val",
+      "definition": "hard",
+      "n": 646,
+      "consistency_rate": 0.568111,
+      "consistent": {
+        "n": 367,
+        "gold_composition": {
+          "Clear Reply": 114,
+          "Ambivalent Reply": 203,
+          "Clear Non-Reply": 50
+        },
+        "pred_composition": {
+          "Clear Reply": 93,
+          "Ambivalent Reply": 200,
+          "Clear Non-Reply": 74
+        },
+        "accuracy": 0.681199,
+        "error_rate": 0.318801,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 114,
+            "accuracy": 0.570175
+          },
+          "Ambivalent Reply": {
+            "n": 203,
+            "accuracy": 0.729064
+          },
+          "Clear Non-Reply": {
+            "n": 50,
+            "accuracy": 0.74
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 279,
+        "gold_composition": {
+          "Clear Reply": 76,
+          "Ambivalent Reply": 192,
+          "Clear Non-Reply": 11
+        },
+        "pred_composition": {
+          "Clear Reply": 0,
+          "Ambivalent Reply": 263,
+          "Clear Non-Reply": 16
+        },
+        "accuracy": 0.688172,
+        "error_rate": 0.311828,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 76,
+            "accuracy": 0.0
+          },
+          "Ambivalent Reply": {
+            "n": 192,
+            "accuracy": 0.96875
+          },
+          "Clear Non-Reply": {
+            "n": 11,
+            "accuracy": 0.545455
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 367,
+        "gold_composition": {
+          "Clear Reply": 103,
+          "Ambivalent Reply": 227,
+          "Clear Non-Reply": 37
+        },
+        "pred_composition": {
+          "Clear Reply": 38,
+          "Ambivalent Reply": 281,
+          "Clear Non-Reply": 48
+        },
+        "accuracy": 0.711172,
+        "error_rate": 0.288828,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 103,
+            "accuracy": 0.252427
+          },
+          "Ambivalent Reply": {
+            "n": 227,
+            "accuracy": 0.903084
+          },
+          "Clear Non-Reply": {
+            "n": 37,
+            "accuracy": 0.810811
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": -0.006973,
+      "error_gap_consistent_minus_confidence": 0.029973
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "definition": "aggregated",
+      "n": 646,
+      "consistency_rate": 0.958204,
+      "consistent": {
+        "n": 619,
+        "gold_composition": {
+          "Clear Reply": 182,
+          "Ambivalent Reply": 379,
+          "Clear Non-Reply": 58
+        },
+        "pred_composition": {
+          "Clear Reply": 91,
+          "Ambivalent Reply": 449,
+          "Clear Non-Reply": 79
+        },
+        "accuracy": 0.691438,
+        "error_rate": 0.308562,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 182,
+            "accuracy": 0.351648
+          },
+          "Ambivalent Reply": {
+            "n": 379,
+            "accuracy": 0.854881
+          },
+          "Clear Non-Reply": {
+            "n": 58,
+            "accuracy": 0.689655
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 27,
+        "gold_composition": {
+          "Clear Reply": 8,
+          "Ambivalent Reply": 16,
+          "Clear Non-Reply": 3
+        },
+        "pred_composition": {
+          "Clear Reply": 2,
+          "Ambivalent Reply": 14,
+          "Clear Non-Reply": 11
+        },
+        "accuracy": 0.518519,
+        "error_rate": 0.481481,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 8,
+            "accuracy": 0.125
+          },
+          "Ambivalent Reply": {
+            "n": 16,
+            "accuracy": 0.625
+          },
+          "Clear Non-Reply": {
+            "n": 3,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 619,
+        "gold_composition": {
+          "Clear Reply": 177,
+          "Ambivalent Reply": 384,
+          "Clear Non-Reply": 58
+        },
+        "pred_composition": {
+          "Clear Reply": 87,
+          "Ambivalent Reply": 447,
+          "Clear Non-Reply": 85
+        },
+        "accuracy": 0.689822,
+        "error_rate": 0.310178,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 177,
+            "accuracy": 0.338983
+          },
+          "Ambivalent Reply": {
+            "n": 384,
+            "accuracy": 0.846354
+          },
+          "Clear Non-Reply": {
+            "n": 58,
+            "accuracy": 0.724138
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.172919,
+      "error_gap_consistent_minus_confidence": -0.001616
+    },
+    {
+      "seed": 42,
+      "split": "test",
+      "definition": "hard",
+      "n": 308,
+      "consistency_rate": 0.512987,
+      "consistent": {
+        "n": 158,
+        "gold_composition": {
+          "Clear Reply": 40,
+          "Ambivalent Reply": 100,
+          "Clear Non-Reply": 18
+        },
+        "pred_composition": {
+          "Clear Reply": 17,
+          "Ambivalent Reply": 106,
+          "Clear Non-Reply": 35
+        },
+        "accuracy": 0.639241,
+        "error_rate": 0.360759,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 40,
+            "accuracy": 0.3
+          },
+          "Ambivalent Reply": {
+            "n": 100,
+            "accuracy": 0.77
+          },
+          "Clear Non-Reply": {
+            "n": 18,
+            "accuracy": 0.666667
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 150,
+        "gold_composition": {
+          "Clear Reply": 39,
+          "Ambivalent Reply": 106,
+          "Clear Non-Reply": 5
+        },
+        "pred_composition": {
+          "Clear Reply": 0,
+          "Ambivalent Reply": 145,
+          "Clear Non-Reply": 5
+        },
+        "accuracy": 0.726667,
+        "error_rate": 0.273333,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 39,
+            "accuracy": 0.0
+          },
+          "Ambivalent Reply": {
+            "n": 106,
+            "accuracy": 0.990566
+          },
+          "Clear Non-Reply": {
+            "n": 5,
+            "accuracy": 0.8
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 158,
+        "gold_composition": {
+          "Clear Reply": 34,
+          "Ambivalent Reply": 114,
+          "Clear Non-Reply": 10
+        },
+        "pred_composition": {
+          "Clear Reply": 5,
+          "Ambivalent Reply": 137,
+          "Clear Non-Reply": 16
+        },
+        "accuracy": 0.765823,
+        "error_rate": 0.234177,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 34,
+            "accuracy": 0.147059
+          },
+          "Ambivalent Reply": {
+            "n": 114,
+            "accuracy": 0.947368
+          },
+          "Clear Non-Reply": {
+            "n": 10,
+            "accuracy": 0.8
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": -0.087426,
+      "error_gap_consistent_minus_confidence": 0.126582
+    },
+    {
+      "seed": 42,
+      "split": "test",
+      "definition": "aggregated",
+      "n": 308,
+      "consistency_rate": 0.954545,
+      "consistent": {
+        "n": 294,
+        "gold_composition": {
+          "Clear Reply": 76,
+          "Ambivalent Reply": 199,
+          "Clear Non-Reply": 19
+        },
+        "pred_composition": {
+          "Clear Reply": 15,
+          "Ambivalent Reply": 247,
+          "Clear Non-Reply": 32
+        },
+        "accuracy": 0.690476,
+        "error_rate": 0.309524,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 76,
+            "accuracy": 0.144737
+          },
+          "Ambivalent Reply": {
+            "n": 199,
+            "accuracy": 0.904523
+          },
+          "Clear Non-Reply": {
+            "n": 19,
+            "accuracy": 0.631579
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 14,
+        "gold_composition": {
+          "Clear Reply": 3,
+          "Ambivalent Reply": 7,
+          "Clear Non-Reply": 4
+        },
+        "pred_composition": {
+          "Clear Reply": 2,
+          "Ambivalent Reply": 4,
+          "Clear Non-Reply": 8
+        },
+        "accuracy": 0.5,
+        "error_rate": 0.5,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 3,
+            "accuracy": 0.333333
+          },
+          "Ambivalent Reply": {
+            "n": 7,
+            "accuracy": 0.285714
+          },
+          "Clear Non-Reply": {
+            "n": 4,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 294,
+        "gold_composition": {
+          "Clear Reply": 74,
+          "Ambivalent Reply": 199,
+          "Clear Non-Reply": 21
+        },
+        "pred_composition": {
+          "Clear Reply": 14,
+          "Ambivalent Reply": 247,
+          "Clear Non-Reply": 33
+        },
+        "accuracy": 0.687075,
+        "error_rate": 0.312925,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 74,
+            "accuracy": 0.121622
+          },
+          "Ambivalent Reply": {
+            "n": 199,
+            "accuracy": 0.899497
+          },
+          "Clear Non-Reply": {
+            "n": 21,
+            "accuracy": 0.666667
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.190476,
+      "error_gap_consistent_minus_confidence": -0.003401
+    },
+    {
+      "seed": 2023,
+      "split": "val",
+      "definition": "hard",
+      "n": 646,
+      "consistency_rate": 0.766254,
+      "consistent": {
+        "n": 495,
+        "gold_composition": {
+          "Clear Reply": 148,
+          "Ambivalent Reply": 296,
+          "Clear Non-Reply": 51
+        },
+        "pred_composition": {
+          "Clear Reply": 152,
+          "Ambivalent Reply": 299,
+          "Clear Non-Reply": 44
+        },
+        "accuracy": 0.682828,
+        "error_rate": 0.317172,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 148,
+            "accuracy": 0.601351
+          },
+          "Ambivalent Reply": {
+            "n": 296,
+            "accuracy": 0.746622
+          },
+          "Clear Non-Reply": {
+            "n": 51,
+            "accuracy": 0.54902
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 151,
+        "gold_composition": {
+          "Clear Reply": 42,
+          "Ambivalent Reply": 99,
+          "Clear Non-Reply": 10
+        },
+        "pred_composition": {
+          "Clear Reply": 0,
+          "Ambivalent Reply": 142,
+          "Clear Non-Reply": 9
+        },
+        "accuracy": 0.695364,
+        "error_rate": 0.304636,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 42,
+            "accuracy": 0.0
+          },
+          "Ambivalent Reply": {
+            "n": 99,
+            "accuracy": 1.0
+          },
+          "Clear Non-Reply": {
+            "n": 10,
+            "accuracy": 0.6
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 495,
+        "gold_composition": {
+          "Clear Reply": 147,
+          "Ambivalent Reply": 303,
+          "Clear Non-Reply": 45
+        },
+        "pred_composition": {
+          "Clear Reply": 105,
+          "Ambivalent Reply": 353,
+          "Clear Non-Reply": 37
+        },
+        "accuracy": 0.731313,
+        "error_rate": 0.268687,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 147,
+            "accuracy": 0.489796
+          },
+          "Ambivalent Reply": {
+            "n": 303,
+            "accuracy": 0.867987
+          },
+          "Clear Non-Reply": {
+            "n": 45,
+            "accuracy": 0.6
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": -0.012536,
+      "error_gap_consistent_minus_confidence": 0.048485
+    },
+    {
+      "seed": 2023,
+      "split": "val",
+      "definition": "aggregated",
+      "n": 646,
+      "consistency_rate": 0.965944,
+      "consistent": {
+        "n": 624,
+        "gold_composition": {
+          "Clear Reply": 182,
+          "Ambivalent Reply": 386,
+          "Clear Non-Reply": 56
+        },
+        "pred_composition": {
+          "Clear Reply": 142,
+          "Ambivalent Reply": 433,
+          "Clear Non-Reply": 49
+        },
+        "accuracy": 0.692308,
+        "error_rate": 0.307692,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 182,
+            "accuracy": 0.467033
+          },
+          "Ambivalent Reply": {
+            "n": 386,
+            "accuracy": 0.818653
+          },
+          "Clear Non-Reply": {
+            "n": 56,
+            "accuracy": 0.553571
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 22,
+        "gold_composition": {
+          "Clear Reply": 8,
+          "Ambivalent Reply": 9,
+          "Clear Non-Reply": 5
+        },
+        "pred_composition": {
+          "Clear Reply": 10,
+          "Ambivalent Reply": 8,
+          "Clear Non-Reply": 4
+        },
+        "accuracy": 0.5,
+        "error_rate": 0.5,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 8,
+            "accuracy": 0.5
+          },
+          "Ambivalent Reply": {
+            "n": 9,
+            "accuracy": 0.444444
+          },
+          "Clear Non-Reply": {
+            "n": 5,
+            "accuracy": 0.6
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 624,
+        "gold_composition": {
+          "Clear Reply": 185,
+          "Ambivalent Reply": 383,
+          "Clear Non-Reply": 56
+        },
+        "pred_composition": {
+          "Clear Reply": 148,
+          "Ambivalent Reply": 428,
+          "Clear Non-Reply": 48
+        },
+        "accuracy": 0.69391,
+        "error_rate": 0.30609,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 185,
+            "accuracy": 0.475676
+          },
+          "Ambivalent Reply": {
+            "n": 383,
+            "accuracy": 0.817232
+          },
+          "Clear Non-Reply": {
+            "n": 56,
+            "accuracy": 0.571429
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.192308,
+      "error_gap_consistent_minus_confidence": 0.001602
+    },
+    {
+      "seed": 2023,
+      "split": "test",
+      "definition": "hard",
+      "n": 308,
+      "consistency_rate": 0.775974,
+      "consistent": {
+        "n": 239,
+        "gold_composition": {
+          "Clear Reply": 57,
+          "Ambivalent Reply": 162,
+          "Clear Non-Reply": 20
+        },
+        "pred_composition": {
+          "Clear Reply": 56,
+          "Ambivalent Reply": 165,
+          "Clear Non-Reply": 18
+        },
+        "accuracy": 0.690377,
+        "error_rate": 0.309623,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 57,
+            "accuracy": 0.491228
+          },
+          "Ambivalent Reply": {
+            "n": 162,
+            "accuracy": 0.783951
+          },
+          "Clear Non-Reply": {
+            "n": 20,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 69,
+        "gold_composition": {
+          "Clear Reply": 22,
+          "Ambivalent Reply": 44,
+          "Clear Non-Reply": 3
+        },
+        "pred_composition": {
+          "Clear Reply": 0,
+          "Ambivalent Reply": 64,
+          "Clear Non-Reply": 5
+        },
+        "accuracy": 0.681159,
+        "error_rate": 0.318841,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 22,
+            "accuracy": 0.0
+          },
+          "Ambivalent Reply": {
+            "n": 44,
+            "accuracy": 1.0
+          },
+          "Clear Non-Reply": {
+            "n": 3,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 239,
+        "gold_composition": {
+          "Clear Reply": 56,
+          "Ambivalent Reply": 169,
+          "Clear Non-Reply": 14
+        },
+        "pred_composition": {
+          "Clear Reply": 40,
+          "Ambivalent Reply": 184,
+          "Clear Non-Reply": 15
+        },
+        "accuracy": 0.715481,
+        "error_rate": 0.284519,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 56,
+            "accuracy": 0.375
+          },
+          "Ambivalent Reply": {
+            "n": 169,
+            "accuracy": 0.846154
+          },
+          "Clear Non-Reply": {
+            "n": 14,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.009218,
+      "error_gap_consistent_minus_confidence": 0.025104
+    },
+    {
+      "seed": 2023,
+      "split": "test",
+      "definition": "aggregated",
+      "n": 308,
+      "consistency_rate": 0.954545,
+      "consistent": {
+        "n": 294,
+        "gold_composition": {
+          "Clear Reply": 70,
+          "Ambivalent Reply": 204,
+          "Clear Non-Reply": 20
+        },
+        "pred_composition": {
+          "Clear Reply": 50,
+          "Ambivalent Reply": 226,
+          "Clear Non-Reply": 18
+        },
+        "accuracy": 0.690476,
+        "error_rate": 0.309524,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 70,
+            "accuracy": 0.328571
+          },
+          "Ambivalent Reply": {
+            "n": 204,
+            "accuracy": 0.833333
+          },
+          "Clear Non-Reply": {
+            "n": 20,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 14,
+        "gold_composition": {
+          "Clear Reply": 9,
+          "Ambivalent Reply": 2,
+          "Clear Non-Reply": 3
+        },
+        "pred_composition": {
+          "Clear Reply": 6,
+          "Ambivalent Reply": 3,
+          "Clear Non-Reply": 5
+        },
+        "accuracy": 0.642857,
+        "error_rate": 0.357143,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 9,
+            "accuracy": 0.555556
+          },
+          "Ambivalent Reply": {
+            "n": 2,
+            "accuracy": 0.5
+          },
+          "Clear Non-Reply": {
+            "n": 3,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 294,
+        "gold_composition": {
+          "Clear Reply": 73,
+          "Ambivalent Reply": 202,
+          "Clear Non-Reply": 19
+        },
+        "pred_composition": {
+          "Clear Reply": 53,
+          "Ambivalent Reply": 222,
+          "Clear Non-Reply": 19
+        },
+        "accuracy": 0.697279,
+        "error_rate": 0.302721,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 73,
+            "accuracy": 0.356164
+          },
+          "Ambivalent Reply": {
+            "n": 202,
+            "accuracy": 0.831683
+          },
+          "Clear Non-Reply": {
+            "n": 19,
+            "accuracy": 0.578947
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.047619,
+      "error_gap_consistent_minus_confidence": 0.006803
+    },
+    {
+      "seed": 20240101,
+      "split": "val",
+      "definition": "hard",
+      "n": 646,
+      "consistency_rate": 0.773994,
+      "consistent": {
+        "n": 500,
+        "gold_composition": {
+          "Clear Reply": 151,
+          "Ambivalent Reply": 295,
+          "Clear Non-Reply": 54
+        },
+        "pred_composition": {
+          "Clear Reply": 197,
+          "Ambivalent Reply": 242,
+          "Clear Non-Reply": 61
+        },
+        "accuracy": 0.624,
+        "error_rate": 0.376,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 151,
+            "accuracy": 0.688742
+          },
+          "Ambivalent Reply": {
+            "n": 295,
+            "accuracy": 0.610169
+          },
+          "Clear Non-Reply": {
+            "n": 54,
+            "accuracy": 0.518519
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 146,
+        "gold_composition": {
+          "Clear Reply": 39,
+          "Ambivalent Reply": 100,
+          "Clear Non-Reply": 7
+        },
+        "pred_composition": {
+          "Clear Reply": 0,
+          "Ambivalent Reply": 142,
+          "Clear Non-Reply": 4
+        },
+        "accuracy": 0.712329,
+        "error_rate": 0.287671,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 39,
+            "accuracy": 0.0
+          },
+          "Ambivalent Reply": {
+            "n": 100,
+            "accuracy": 1.0
+          },
+          "Clear Non-Reply": {
+            "n": 7,
+            "accuracy": 0.571429
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 500,
+        "gold_composition": {
+          "Clear Reply": 155,
+          "Ambivalent Reply": 300,
+          "Clear Non-Reply": 45
+        },
+        "pred_composition": {
+          "Clear Reply": 146,
+          "Ambivalent Reply": 308,
+          "Clear Non-Reply": 46
+        },
+        "accuracy": 0.678,
+        "error_rate": 0.322,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 155,
+            "accuracy": 0.56129
+          },
+          "Ambivalent Reply": {
+            "n": 300,
+            "accuracy": 0.756667
+          },
+          "Clear Non-Reply": {
+            "n": 45,
+            "accuracy": 0.555556
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": -0.088329,
+      "error_gap_consistent_minus_confidence": 0.054
+    },
+    {
+      "seed": 20240101,
+      "split": "val",
+      "definition": "aggregated",
+      "n": 646,
+      "consistency_rate": 0.956656,
+      "consistent": {
+        "n": 618,
+        "gold_composition": {
+          "Clear Reply": 180,
+          "Ambivalent Reply": 382,
+          "Clear Non-Reply": 56
+        },
+        "pred_composition": {
+          "Clear Reply": 187,
+          "Ambivalent Reply": 372,
+          "Clear Non-Reply": 59
+        },
+        "accuracy": 0.650485,
+        "error_rate": 0.349515,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 180,
+            "accuracy": 0.555556
+          },
+          "Ambivalent Reply": {
+            "n": 382,
+            "accuracy": 0.717277
+          },
+          "Clear Non-Reply": {
+            "n": 56,
+            "accuracy": 0.5
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 28,
+        "gold_composition": {
+          "Clear Reply": 10,
+          "Ambivalent Reply": 13,
+          "Clear Non-Reply": 5
+        },
+        "pred_composition": {
+          "Clear Reply": 10,
+          "Ambivalent Reply": 12,
+          "Clear Non-Reply": 6
+        },
+        "accuracy": 0.5,
+        "error_rate": 0.5,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 10,
+            "accuracy": 0.4
+          },
+          "Ambivalent Reply": {
+            "n": 13,
+            "accuracy": 0.461538
+          },
+          "Clear Non-Reply": {
+            "n": 5,
+            "accuracy": 0.8
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 618,
+        "gold_composition": {
+          "Clear Reply": 182,
+          "Ambivalent Reply": 381,
+          "Clear Non-Reply": 55
+        },
+        "pred_composition": {
+          "Clear Reply": 186,
+          "Ambivalent Reply": 372,
+          "Clear Non-Reply": 60
+        },
+        "accuracy": 0.650485,
+        "error_rate": 0.349515,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 182,
+            "accuracy": 0.549451
+          },
+          "Ambivalent Reply": {
+            "n": 381,
+            "accuracy": 0.716535
+          },
+          "Clear Non-Reply": {
+            "n": 55,
+            "accuracy": 0.527273
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.150485,
+      "error_gap_consistent_minus_confidence": 0.0
+    },
+    {
+      "seed": 20240101,
+      "split": "test",
+      "definition": "hard",
+      "n": 308,
+      "consistency_rate": 0.733766,
+      "consistent": {
+        "n": 226,
+        "gold_composition": {
+          "Clear Reply": 62,
+          "Ambivalent Reply": 145,
+          "Clear Non-Reply": 19
+        },
+        "pred_composition": {
+          "Clear Reply": 90,
+          "Ambivalent Reply": 108,
+          "Clear Non-Reply": 28
+        },
+        "accuracy": 0.59292,
+        "error_rate": 0.40708,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 62,
+            "accuracy": 0.645161
+          },
+          "Ambivalent Reply": {
+            "n": 145,
+            "accuracy": 0.565517
+          },
+          "Clear Non-Reply": {
+            "n": 19,
+            "accuracy": 0.631579
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 82,
+        "gold_composition": {
+          "Clear Reply": 17,
+          "Ambivalent Reply": 61,
+          "Clear Non-Reply": 4
+        },
+        "pred_composition": {
+          "Clear Reply": 0,
+          "Ambivalent Reply": 78,
+          "Clear Non-Reply": 4
+        },
+        "accuracy": 0.780488,
+        "error_rate": 0.219512,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 17,
+            "accuracy": 0.0
+          },
+          "Ambivalent Reply": {
+            "n": 61,
+            "accuracy": 1.0
+          },
+          "Clear Non-Reply": {
+            "n": 4,
+            "accuracy": 0.75
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 226,
+        "gold_composition": {
+          "Clear Reply": 59,
+          "Ambivalent Reply": 152,
+          "Clear Non-Reply": 15
+        },
+        "pred_composition": {
+          "Clear Reply": 60,
+          "Ambivalent Reply": 147,
+          "Clear Non-Reply": 19
+        },
+        "accuracy": 0.668142,
+        "error_rate": 0.331858,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 59,
+            "accuracy": 0.508475
+          },
+          "Ambivalent Reply": {
+            "n": 152,
+            "accuracy": 0.743421
+          },
+          "Clear Non-Reply": {
+            "n": 15,
+            "accuracy": 0.533333
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": -0.187568,
+      "error_gap_consistent_minus_confidence": 0.075222
+    },
+    {
+      "seed": 20240101,
+      "split": "test",
+      "definition": "aggregated",
+      "n": 308,
+      "consistency_rate": 0.944805,
+      "consistent": {
+        "n": 291,
+        "gold_composition": {
+          "Clear Reply": 78,
+          "Ambivalent Reply": 196,
+          "Clear Non-Reply": 17
+        },
+        "pred_composition": {
+          "Clear Reply": 83,
+          "Ambivalent Reply": 183,
+          "Clear Non-Reply": 25
+        },
+        "accuracy": 0.646048,
+        "error_rate": 0.353952,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 78,
+            "accuracy": 0.5
+          },
+          "Ambivalent Reply": {
+            "n": 196,
+            "accuracy": 0.714286
+          },
+          "Clear Non-Reply": {
+            "n": 17,
+            "accuracy": 0.529412
+          }
+        }
+      },
+      "inconsistent": {
+        "n": 17,
+        "gold_composition": {
+          "Clear Reply": 1,
+          "Ambivalent Reply": 10,
+          "Clear Non-Reply": 6
+        },
+        "pred_composition": {
+          "Clear Reply": 7,
+          "Ambivalent Reply": 3,
+          "Clear Non-Reply": 7
+        },
+        "accuracy": 0.588235,
+        "error_rate": 0.411765,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 1,
+            "accuracy": 1.0
+          },
+          "Ambivalent Reply": {
+            "n": 10,
+            "accuracy": 0.3
+          },
+          "Clear Non-Reply": {
+            "n": 6,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "confidence_baseline_same_coverage": {
+        "n": 291,
+        "gold_composition": {
+          "Clear Reply": 78,
+          "Ambivalent Reply": 194,
+          "Clear Non-Reply": 19
+        },
+        "pred_composition": {
+          "Clear Reply": 85,
+          "Ambivalent Reply": 180,
+          "Clear Non-Reply": 26
+        },
+        "accuracy": 0.642612,
+        "error_rate": 0.357388,
+        "per_gold_class": {
+          "Clear Reply": {
+            "n": 78,
+            "accuracy": 0.5
+          },
+          "Ambivalent Reply": {
+            "n": 194,
+            "accuracy": 0.706186
+          },
+          "Clear Non-Reply": {
+            "n": 19,
+            "accuracy": 0.578947
+          }
+        }
+      },
+      "error_gap_inconsistent_minus_consistent": 0.057813,
+      "error_gap_consistent_minus_confidence": -0.003436
+    }
+  ]
+}

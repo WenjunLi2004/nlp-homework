@@ -1,0 +1,380 @@
+{
+  "run": "/Users/wenjun/Documents/GitHub/nlp-homework-final/runs/final-hierarchy-20260929",
+  "protocol_sha256": "0d0ef5c1d707c32b1d7e9ba96db39c1615f7fd5dcf2f0954626fb38e4f046ddb",
+  "groups": {
+    "A": {
+      "name": "扁平三分类",
+      "loss": "CE3",
+      "seeds": [
+        42,
+        2023,
+        20240101
+      ],
+      "test_macro_f1": {
+        "values": [
+          0.553554,
+          0.510643,
+          0.562998
+        ],
+        "mean": 0.542398,
+        "std_ddof0": 0.022783
+      },
+      "test_accuracy": {
+        "values": [
+          0.668831,
+          0.659091,
+          0.659091
+        ],
+        "mean": 0.662338,
+        "std_ddof0": 0.004592
+      },
+      "test_macro_precision": {
+        "values": [
+          0.557424,
+          0.520514,
+          0.561461
+        ],
+        "mean": 0.546466,
+        "std_ddof0": 0.018425
+      },
+      "test_macro_recall": {
+        "values": [
+          0.568337,
+          0.509515,
+          0.571286
+        ],
+        "mean": 0.549713,
+        "std_ddof0": 0.02845
+      },
+      "test_per_class_f1": {
+        "Clear Reply": {
+          "values": [
+            0.396947,
+            0.437956,
+            0.411348
+          ],
+          "mean": 0.415417,
+          "std_ddof0": 0.016988
+        },
+        "Ambivalent Reply": {
+          "values": [
+            0.773148,
+            0.767442,
+            0.757647
+          ],
+          "mean": 0.766079,
+          "std_ddof0": 0.006401
+        },
+        "Clear Non-Reply": {
+          "values": [
+            0.490566,
+            0.326531,
+            0.52
+          ],
+          "mean": 0.445699,
+          "std_ddof0": 0.085117
+        }
+      },
+      "val_coarse_macro_f1": {
+        "values": [
+          0.610156,
+          0.590651,
+          0.592165
+        ],
+        "mean": 0.597657,
+        "std_ddof0": 0.00886
+      },
+      "best_epoch": [
+        3,
+        4,
+        4
+      ],
+      "stopped_epoch": [
+        4,
+        4,
+        4
+      ],
+      "train_seconds": {
+        "values": [
+          56.4,
+          55.8,
+          55.8
+        ],
+        "mean": 56.0,
+        "std_ddof0": 0.282843
+      }
+    },
+    "B": {
+      "name": "粗细粒度多任务",
+      "loss": "CE3 + 0.3*CE9",
+      "seeds": [
+        42,
+        2023,
+        20240101
+      ],
+      "test_macro_f1": {
+        "values": [
+          0.518145,
+          0.588746,
+          0.582806
+        ],
+        "mean": 0.563233,
+        "std_ddof0": 0.031974
+      },
+      "test_accuracy": {
+        "values": [
+          0.681818,
+          0.688312,
+          0.642857
+        ],
+        "mean": 0.670996,
+        "std_ddof0": 0.020073
+      },
+      "test_macro_precision": {
+        "values": [
+          0.610327,
+          0.603981,
+          0.560671
+        ],
+        "mean": 0.59166,
+        "std_ddof0": 0.022065
+      },
+      "test_macro_recall": {
+        "values": [
+          0.577015,
+          0.583248,
+          0.617559
+        ],
+        "mean": 0.592608,
+        "std_ddof0": 0.017826
+      },
+      "test_per_class_f1": {
+        "Clear Reply": {
+          "values": [
+            0.25,
+            0.414815,
+            0.473373
+          ],
+          "mean": 0.379396,
+          "std_ddof0": 0.094568
+        },
+        "Ambivalent Reply": {
+          "values": [
+            0.796499,
+            0.786207,
+            0.729592
+          ],
+          "mean": 0.770766,
+          "std_ddof0": 0.029416
+        },
+        "Clear Non-Reply": {
+          "values": [
+            0.507937,
+            0.565217,
+            0.545455
+          ],
+          "mean": 0.539536,
+          "std_ddof0": 0.023756
+        }
+      },
+      "val_coarse_macro_f1": {
+        "values": [
+          0.602485,
+          0.627503,
+          0.588092
+        ],
+        "mean": 0.606027,
+        "std_ddof0": 0.016283
+      },
+      "best_epoch": [
+        3,
+        4,
+        4
+      ],
+      "stopped_epoch": [
+        4,
+        4,
+        4
+      ],
+      "train_seconds": {
+        "values": [
+          55.4,
+          55.6,
+          54.6
+        ],
+        "mean": 55.2,
+        "std_ddof0": 0.432049
+      },
+      "val_fine_macro_f1": {
+        "values": [
+          0.218615,
+          0.26636,
+          0.234103
+        ],
+        "mean": 0.239693,
+        "std_ddof0": 0.019889
+      }
+    },
+    "C": {
+      "name": "九分类后聚合",
+      "loss": "CE9",
+      "seeds": [
+        42,
+        2023,
+        20240101
+      ],
+      "test_macro_f1": {
+        "values": [
+          0.552895,
+          0.500221,
+          0.54149
+        ],
+        "mean": 0.531535,
+        "std_ddof0": 0.022627
+      },
+      "test_accuracy": {
+        "values": [
+          0.701299,
+          0.688312,
+          0.668831
+        ],
+        "mean": 0.686147,
+        "std_ddof0": 0.013343
+      },
+      "test_macro_precision": {
+        "values": [
+          0.613256,
+          0.58731,
+          0.537824
+        ],
+        "mean": 0.579463,
+        "std_ddof0": 0.031291
+      },
+      "test_macro_recall": {
+        "values": [
+          0.556036,
+          0.479988,
+          0.545584
+        ],
+        "mean": 0.527203,
+        "std_ddof0": 0.033658
+      },
+      "test_per_class_f1": {
+        "Clear Reply": {
+          "values": [
+            0.363636,
+            0.321429,
+            0.528302
+          ],
+          "mean": 0.404456,
+          "std_ddof0": 0.089252
+        },
+        "Ambivalent Reply": {
+          "values": [
+            0.805252,
+            0.800857,
+            0.762836
+          ],
+          "mean": 0.789648,
+          "std_ddof0": 0.019044
+        },
+        "Clear Non-Reply": {
+          "values": [
+            0.489796,
+            0.378378,
+            0.333333
+          ],
+          "mean": 0.400503,
+          "std_ddof0": 0.065763
+        }
+      },
+      "val_coarse_macro_f1": {
+        "values": [
+          0.625822,
+          0.609608,
+          0.604788
+        ],
+        "mean": 0.613406,
+        "std_ddof0": 0.008997
+      },
+      "best_epoch": [
+        3,
+        3,
+        4
+      ],
+      "stopped_epoch": [
+        4,
+        4,
+        4
+      ],
+      "train_seconds": {
+        "values": [
+          56.2,
+          53.9,
+          55.6
+        ],
+        "mean": 55.233333,
+        "std_ddof0": 0.974109
+      },
+      "val_fine_macro_f1": {
+        "values": [
+          0.303849,
+          0.310773,
+          0.283045
+        ],
+        "mean": 0.299222,
+        "std_ddof0": 0.011783
+      }
+    }
+  },
+  "B_consistency_file": "evaluation/consistency_B.json",
+  "C_decoding_file": "evaluation/decoding_C.json",
+  "bootstrap": {
+    "A": {
+      "point": 0.542398,
+      "ci95": [
+        0.464701,
+        0.603977
+      ],
+      "share_above_zero": null
+    },
+    "B": {
+      "point": 0.563233,
+      "ci95": [
+        0.4851,
+        0.61906
+      ],
+      "share_above_zero": null
+    },
+    "C": {
+      "point": 0.531535,
+      "ci95": [
+        0.456289,
+        0.584199
+      ],
+      "share_above_zero": null
+    },
+    "B-A": {
+      "point": 0.020834,
+      "ci95": [
+        -0.014557,
+        0.060735
+      ],
+      "share_above_zero": 0.8655
+    },
+    "C-A": {
+      "point": -0.010863,
+      "ci95": [
+        -0.072069,
+        0.045974
+      ],
+      "share_above_zero": 0.341
+    }
+  },
+  "bootstrap_n_groups": 56,
+  "notes": [
+    "标准差为三个种子的总体标准差（ddof=0）",
+    "测试集在历史实验中已被使用，不是从未查看过的新测试集",
+    "九类指标只在验证集上报告，该验证集同时用于选模"
+  ]
+}
