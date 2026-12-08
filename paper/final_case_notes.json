@@ -1,0 +1,125 @@
+{
+  "selection_note": "案例由 src/final_evaluate.py 按测试集评估之前写定的规则 R1–R5 从官方测试集中挑选（见 evaluation/case_rules.json），挑选后逐条阅读完整问答并写出分析；分析不修改任何金标。三位标注者的九类标签取自官方测试集的 annotator1–3 字段（results/final-annotator-analysis-20261013/test_annotator_labels.csv）。",
+  "cases": [
+    {
+      "sample_id": "qevasion:test:11",
+      "type": "概括性表态与明确回答的边界",
+      "question_note": "子问题为多国部队的构成与形态（原提问还问由谁领导、谁参加）",
+      "evidence": "the force needs to serve as a complement to a Lebanese force",
+      "analysis": "回答给出了部队的定位：作为黎巴嫩军队的补充，帮助政府控制南部。金标据此判为明确回答。但回答也说明具体形态要等周一的会议形成共识，如果周二开发布会才能答得更好，并用 “In a general sense” 作了限定。三位标注者分别标为 Explicit、Claims ignorance 与 General，父类横跨三个类别，按原论文的规则由专家裁定为明确回答。九个模型一致判为模糊回答，C 的九类头在三个种子上都给出 General，与其中一位标注者相同。这说明“概括但切题”与“过于笼统”之间的边界本身有解释空间，属于标签边界模糊。",
+      "annotators": [
+        "Explicit",
+        "Claims ignorance",
+        "General"
+      ],
+      "fine_heads_by_seed": {
+        "B": [
+          "Dodging",
+          "General",
+          "Explicit"
+        ],
+        "C": [
+          "General",
+          "General",
+          "General"
+        ]
+      }
+    },
+    {
+      "sample_id": "qevasion:test:57",
+      "type": "局部“不知情”的作用范围",
+      "question_note": "子问题为政府针对卡斯特罗去世的应急预案（原提问同时问其病情与流亡者财产）",
+      "evidence": "I don't know. I really don't know.",
+      "analysis": "“I don't know” 回应的是前一个子问题，即卡斯特罗的病情。对于被问的应急预案，回答给出的是“由古巴人民决定政体”的原则性表态，金标因此为模糊回答。九个模型都判为明确不回答，B 的辅助头与 C 的九类头在三个种子上都给出 Claims ignorance。三位标注者中有两位标为 Dodging，另一位同样标为 Claims ignorance，可见把局部的“不知情”扩展到整段回答，人工标注也会出现。多重提问拆分成子问题后，同一回答里的不同句子分别对应不同子问题，这是本任务与情感分类最不同的地方。",
+      "annotators": [
+        "Dodging",
+        "Claims ignorance",
+        "Dodging"
+      ],
+      "fine_heads_by_seed": {
+        "B": [
+          "Claims ignorance",
+          "Claims ignorance",
+          "Claims ignorance"
+        ],
+        "C": [
+          "Claims ignorance",
+          "Claims ignorance",
+          "Claims ignorance"
+        ]
+      }
+    },
+    {
+      "sample_id": "qevasion:test:32",
+      "type": "明确拒答被话题转移稀释",
+      "question_note": "子问题为为何赞同麦凯恩或奥巴马的提议",
+      "evidence": "what I'm not going to do is jump right in the middle of a Presidential campaign",
+      "analysis": "回答开头和结尾都明确拒绝在竞选议题上表态，中段则转去谈油价、食品价格与学生贷款。金标认为说话人公开拒绝提供信息，应为明确不回答；三位标注者中两位标为 Declining to answer，一位标为 Dodging。九个模型都判为模糊回答，B 的辅助头与 C 的九类头在三个种子上都给出 Dodging，与少数标注者的判断相同。该问答约 172 个子词，没有超出 256 的截断预算，所以错误不能归因于截断；更可能的原因是中段的话题转移稀释了拒答信号。",
+      "annotators": [
+        "Dodging",
+        "Declining to answer",
+        "Declining to answer"
+      ],
+      "fine_heads_by_seed": {
+        "B": [
+          "Dodging",
+          "Dodging",
+          "Dodging"
+        ],
+        "C": [
+          "Dodging",
+          "Dodging",
+          "Dodging"
+        ]
+      }
+    },
+    {
+      "sample_id": "qevasion:test:299",
+      "type": "省略问句下的简短直接回答",
+      "question_note": "子问题为 “And if not, why not?”（原提问：是否直接与奥尔默特、西尼乌拉通话，若没有，为什么）",
+      "evidence": "Because Condi is handling those conversations, and she's doing a fine job of doing so.",
+      "analysis": "问句省略了主语和谓语，需要结合原提问理解；回答用一句话直接给出了原因，三位标注者一致标为 Explicit，属于明确回答。该问答只有 32 个子词。A 与 B 的三类头在三个种子上都判为模糊回答，C 在三个种子上都判对；B 的辅助头只在 seed42 上给出 Explicit，另两个种子给出 Dodging，而且即使辅助头给出 Explicit，主头的判断也没有改变。这类短而直接的回答在三类层面容易被多数类吸收，在九类层面 Explicit 的特征更清楚，九类监督可能对它们有帮助。但“A 全错而 C 全对”的测试样本只有这一条，还不足以形成整体提升。",
+      "annotators": [
+        "Explicit",
+        "Explicit",
+        "Explicit"
+      ],
+      "fine_heads_by_seed": {
+        "B": [
+          "Explicit",
+          "Dodging",
+          "Dodging"
+        ],
+        "C": [
+          "Explicit",
+          "Explicit",
+          "Explicit"
+        ]
+      }
+    },
+    {
+      "sample_id": "qevasion:test:30",
+      "type": "先直接回应、后展开立场",
+      "question_note": "子问题为拦截朝鲜船只的新政策",
+      "evidence": "this is not simply a U.S. policy; this is a international policy",
+      "analysis": "回答开头说明这是安理会决议要求的国际政策，随后大段谈论对朝鲜“挑衅换好处”模式的态度与制裁执行，还提到具体如何实施要在未来几个月讨论。金标认为回答已经回应了“新政策”这一子问题；三位标注者中两位标为 Explicit，一位标为 Dodging。该问答约 315 个子词，超出 256 的部分位于回答末尾，证据句在开头，没有被截掉。模型可能被后文的立场宣示和延后表述吸引，判为模糊回答。B 的主头三个种子都判错，主头最大概率三种子均值为 0.7552，在规则 R5 的 4 条候选中最高（但在全测试集 308 条中仅居第 46 百分位，并非整体高置信）；与此同时辅助头在三个种子上都给出 Explicit，仅在硬路径口径下与主头不一致（聚合后辅助头仍以 0.71–0.73 的概率指向模糊回答，与主头一致）。这对应 4.4 节中“硬路径不一致且金标为明确回答时主头一律判错”的局部现象，并不构成整体的一致性置信规律。",
+      "annotators": [
+        "Explicit",
+        "Dodging",
+        "Explicit"
+      ],
+      "fine_heads_by_seed": {
+        "B": [
+          "Explicit",
+          "Explicit",
+          "Explicit"
+        ],
+        "C": [
+          "Dodging",
+          "Implicit",
+          "Implicit"
+        ]
+      }
+    }
+  ]
+}
