@@ -1,0 +1,274 @@
+{
+  "protocol": {
+    "fine_gold": "三位标注者中至少两人相同的九类标签；无多数的样本不参与九类指标（原文由专家裁定，结果未发布）",
+    "fine_macro_f1_main": "只覆盖多数票金标中出现过的类别；macro_f1_all9 为九类全算（与验证集口径相同）",
+    "any_annotator_match": "全部 308 条上，预测的九类标签与任一标注者相同的比例",
+    "coarse_unanimous": "三位标注者的九类标签映射到父类后完全相同",
+    "errors_matching_an_annotator_parent": "模型三类预测错误的样本中，预测类别等于至少一位标注者父类的比例",
+    "std": "三个种子的总体标准差（ddof=0）",
+    "note": "补充分析在正式结果之后加入，只读取冻结模型的预测，不用于任何训练、选模或阈值选择"
+  },
+  "source": {
+    "run": "final-hierarchy-20260929",
+    "dataset": "ailsntua/QEvasion",
+    "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+    "protocol_sha256": "0d0ef5c1d707c32b1d7e9ba96db39c1615f7fd5dcf2f0954626fb38e4f046ddb",
+    "prediction_sha256": {
+      "A_seed42": "f4bcc40d6110e75eadac13e954aea441ebd6a63d720f76179f1bf7ecab5caa27",
+      "A_seed2023": "064d96b9c88089e8e70eaad5eec888589208471a674045f058c9467bd468f3d8",
+      "A_seed20240101": "b49ec717fd6b2bb09a92f7c09df5e4ad0d411d83ce341b4e92c56eec8b8f0113",
+      "B_seed42": "fd9a774f8a6faf2d734ead8295aa0f0ce0901e14d34628035440d966a6bbb12b",
+      "B_seed2023": "2a6a79eb4c576ab2898cafa82c068ba8df43cb33c1ab18f9ac73d81522284d33",
+      "B_seed20240101": "9c0b46cbd89973099d1af68337fd1fbc1aa34efa986520749fbbecdad00b4ca8",
+      "C_seed42": "e53425dc837e6b7f536f67b42d84ed4313bce9e96ef4b718cd1202afe01a4e31",
+      "C_seed2023": "4832300bf123207e13f7b6511cf310613d78afbda2ac05afdcab44236dc5d57b",
+      "C_seed20240101": "934815f741bf351c647855298562e96af310e6aeea8596cc63022c203977c134"
+    },
+    "annotator_table": "test_annotator_labels.csv"
+  },
+  "annotators": {
+    "n": 308,
+    "fine_majority_n": 275,
+    "fine_no_majority_n": 33,
+    "fine_majority_parent_equals_gold": {
+      "n": 275,
+      "rate": 1.0
+    },
+    "fine_majority_distribution": {
+      "Explicit": 77,
+      "Implicit": 57,
+      "General": 48,
+      "Partial/half-answer": 3,
+      "Dodging": 50,
+      "Deflection": 17,
+      "Declining to answer": 11,
+      "Claims ignorance": 8,
+      "Clarification": 4
+    },
+    "pairwise_agreement_fine": 0.568182,
+    "pairwise_agreement_coarse": 0.816017,
+    "coarse_unanimous_n": 224,
+    "coarse_unanimous_by_gold": {
+      "Clear Reply": {
+        "n": 79,
+        "unanimous": 47
+      },
+      "Ambivalent Reply": {
+        "n": 206,
+        "unanimous": 162
+      },
+      "Clear Non-Reply": {
+        "n": 23,
+        "unanimous": 15
+      }
+    }
+  },
+  "fine_test": {
+    "B": {
+      "accuracy": {
+        "values": [
+          0.294545,
+          0.334545,
+          0.323636
+        ],
+        "mean": 0.317576,
+        "std_ddof0": 0.016883
+      },
+      "macro_f1_present_classes": {
+        "values": [
+          0.173021,
+          0.296577,
+          0.175394
+        ],
+        "mean": 0.214997,
+        "std_ddof0": 0.057694
+      },
+      "macro_f1_all9": {
+        "values": [
+          0.173021,
+          0.296577,
+          0.175394
+        ],
+        "mean": 0.214997,
+        "std_ddof0": 0.057694
+      },
+      "any_annotator_match_all308": {
+        "values": [
+          0.415584,
+          0.477273,
+          0.451299
+        ],
+        "mean": 0.448052,
+        "std_ddof0": 0.025289
+      },
+      "per_class_f1_mean": {
+        "Explicit": 0.501669,
+        "Implicit": 0.088651,
+        "General": 0.025157,
+        "Partial/half-answer": 0.0,
+        "Dodging": 0.301809,
+        "Deflection": 0.0,
+        "Declining to answer": 0.378801,
+        "Claims ignorance": 0.416667,
+        "Clarification": 0.222222
+      }
+    },
+    "C": {
+      "accuracy": {
+        "values": [
+          0.338182,
+          0.316364,
+          0.312727
+        ],
+        "mean": 0.322424,
+        "std_ddof0": 0.011241
+      },
+      "macro_f1_present_classes": {
+        "values": [
+          0.282314,
+          0.240555,
+          0.22672
+        ],
+        "mean": 0.249863,
+        "std_ddof0": 0.023631
+      },
+      "macro_f1_all9": {
+        "values": [
+          0.282314,
+          0.240555,
+          0.22672
+        ],
+        "mean": 0.249863,
+        "std_ddof0": 0.023631
+      },
+      "any_annotator_match_all308": {
+        "values": [
+          0.480519,
+          0.451299,
+          0.441558
+        ],
+        "mean": 0.457792,
+        "std_ddof0": 0.016555
+      },
+      "per_class_f1_mean": {
+        "Explicit": 0.504914,
+        "Implicit": 0.145177,
+        "General": 0.083417,
+        "Partial/half-answer": 0.0,
+        "Dodging": 0.292539,
+        "Deflection": 0.0,
+        "Declining to answer": 0.325287,
+        "Claims ignorance": 0.502193,
+        "Clarification": 0.395238
+      }
+    }
+  },
+  "label_boundary": {
+    "n_unanimous": 224,
+    "n_disagree": 84,
+    "by_group": {
+      "A": {
+        "error_rate_unanimous": {
+          "values": [
+            0.267857,
+            0.267857,
+            0.272321
+          ],
+          "mean": 0.269345,
+          "std_ddof0": 0.002104
+        },
+        "error_rate_disagree": {
+          "values": [
+            0.5,
+            0.535714,
+            0.52381
+          ],
+          "mean": 0.519841,
+          "std_ddof0": 0.014848
+        }
+      },
+      "B": {
+        "error_rate_unanimous": {
+          "values": [
+            0.263393,
+            0.236607,
+            0.28125
+          ],
+          "mean": 0.260417,
+          "std_ddof0": 0.018346
+        },
+        "error_rate_disagree": {
+          "values": [
+            0.464286,
+            0.511905,
+            0.559524
+          ],
+          "mean": 0.511905,
+          "std_ddof0": 0.038881
+        }
+      },
+      "C": {
+        "error_rate_unanimous": {
+          "values": [
+            0.236607,
+            0.232143,
+            0.25
+          ],
+          "mean": 0.239583,
+          "std_ddof0": 0.007588
+        },
+        "error_rate_disagree": {
+          "values": [
+            0.464286,
+            0.52381,
+            0.547619
+          ],
+          "mean": 0.511905,
+          "std_ddof0": 0.035047
+        }
+      }
+    },
+    "all_nine_wrong": {
+      "n": 41,
+      "disagree": 24,
+      "gold_composition": {
+        "Clear Reply": 29,
+        "Ambivalent Reply": 7,
+        "Clear Non-Reply": 5
+      }
+    },
+    "all_nine_right": {
+      "n": 135,
+      "disagree": 20
+    },
+    "errors_matching_an_annotator_parent": {
+      "A": {
+        "values": [
+          0.382353,
+          0.390476,
+          0.390476
+        ],
+        "mean": 0.387768,
+        "std_ddof0": 0.003829
+      },
+      "B": {
+        "values": [
+          0.357143,
+          0.4375,
+          0.409091
+        ],
+        "mean": 0.401245,
+        "std_ddof0": 0.033272
+      },
+      "C": {
+        "values": [
+          0.402174,
+          0.447917,
+          0.431373
+        ],
+        "mean": 0.427154,
+        "std_ddof0": 0.018911
+      }
+    }
+  }
+}
