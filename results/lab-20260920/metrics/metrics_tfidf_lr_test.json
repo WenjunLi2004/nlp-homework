@@ -1,0 +1,66 @@
+{
+  "model": "tfidf_lr",
+  "split": "test",
+  "accuracy": 0.5324675324675324,
+  "macro_precision": 0.4302968960863698,
+  "macro_recall": 0.4410734291205141,
+  "macro_f1": 0.43433981779846437,
+  "weighted_f1": 0.5423174510177733,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.25,
+      "recall": 0.2911392405063291,
+      "f1": 0.26900584795321636,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6947368421052632,
+      "recall": 0.6407766990291263,
+      "f1": 0.6666666666666666,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.34615384615384615,
+      "recall": 0.391304347826087,
+      "f1": 0.3673469387755102,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      23,
+      50,
+      6
+    ],
+    [
+      63,
+      132,
+      11
+    ],
+    [
+      6,
+      8,
+      9
+    ]
+  ],
+  "labels": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "report_text": "                  precision    recall  f1-score   support\n\n     Clear Reply     0.2500    0.2911    0.2690        79\nAmbivalent Reply     0.6947    0.6408    0.6667       206\n Clear Non-Reply     0.3462    0.3913    0.3673        23\n\n        accuracy                         0.5325       308\n       macro avg     0.4303    0.4411    0.4343       308\n    weighted avg     0.5546    0.5325    0.5423       308\n",
+  "meta": {
+    "config": {
+      "ngram_range": "(1, 2)",
+      "class_weight": "balanced",
+      "C": "0.5"
+    },
+    "selection_protocol": "fixed_train_val_macro_f1",
+    "val_macro_f1": 0.51997951808561,
+    "fit_rows": 2710,
+    "validation_rows": 646,
+    "vector_dim": 105068,
+    "search_seconds": 82.34,
+    "fit_seconds": 5.22
+  }
+}

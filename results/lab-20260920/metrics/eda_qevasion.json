@@ -1,0 +1,399 @@
+{
+  "task": "qevasion",
+  "data_report": {
+    "task": "qevasion",
+    "hf_path": "ailsntua/QEvasion",
+    "hf_name": null,
+    "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+    "raw_schema": {
+      "train": {
+        "source_split": "train",
+        "rows_before_subsample": 3448,
+        "fields": {
+          "title": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "date": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "president": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "url": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "question_order": {
+            "dtype": "Value('int64')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "interview_question": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "interview_answer": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "gpt3.5_summary": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "gpt3.5_prediction": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "question": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "annotator_id": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "annotator1": {
+            "dtype": "Value('string')",
+            "missing_count": 3448,
+            "missing_fraction": 1.0
+          },
+          "annotator2": {
+            "dtype": "Value('string')",
+            "missing_count": 3448,
+            "missing_fraction": 1.0
+          },
+          "annotator3": {
+            "dtype": "Value('string')",
+            "missing_count": 3448,
+            "missing_fraction": 1.0
+          },
+          "inaudible": {
+            "dtype": "Value('bool')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "multiple_questions": {
+            "dtype": "Value('bool')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "affirmative_questions": {
+            "dtype": "Value('bool')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "index": {
+            "dtype": "Value('int64')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "clarity_label": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "evasion_label": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          }
+        }
+      },
+      "test": {
+        "source_split": "test",
+        "rows_before_subsample": 308,
+        "fields": {
+          "title": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          },
+          "date": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          },
+          "president": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          },
+          "url": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "question_order": {
+            "dtype": "Value('int64')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "interview_question": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "interview_answer": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "gpt3.5_summary": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          },
+          "gpt3.5_prediction": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          },
+          "question": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "annotator_id": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          },
+          "annotator1": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "annotator2": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "annotator3": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "inaudible": {
+            "dtype": "Value('bool')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "multiple_questions": {
+            "dtype": "Value('bool')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "affirmative_questions": {
+            "dtype": "Value('bool')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "index": {
+            "dtype": "Value('int64')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "clarity_label": {
+            "dtype": "Value('string')",
+            "missing_count": 0,
+            "missing_fraction": 0.0
+          },
+          "evasion_label": {
+            "dtype": "Value('string')",
+            "missing_count": 308,
+            "missing_fraction": 1.0
+          }
+        }
+      }
+    },
+    "accessed": "2026-09-20",
+    "labels": [
+      "Clear Reply",
+      "Ambivalent Reply",
+      "Clear Non-Reply"
+    ],
+    "label_map": {
+      "Clear Reply": "Clear Reply",
+      "Ambivalent": "Ambivalent Reply",
+      "Ambivalent Reply": "Ambivalent Reply",
+      "Clear Non-Reply": "Clear Non-Reply"
+    },
+    "field_mapping": {
+      "text_a": "question (目标子问题 question)",
+      "text_b": "interview_answer (完整回答 interview_answer)",
+      "label": "clarity_label",
+      "group": "url"
+    },
+    "split_val_strategy": "GroupShuffleSplit(by group)",
+    "val_ratio": 0.2,
+    "seed": 42,
+    "raw_audit": [
+      {
+        "split": "train",
+        "n_raw": 3448,
+        "empty_text_a": 0,
+        "empty_text_b": 0,
+        "missing_core_rows": 0,
+        "null_label": 0,
+        "unmapped_label": [],
+        "dup_pairs": 76,
+        "dup_groups": 76,
+        "dup_groups_label_conflict": 16,
+        "len_a_mean_chars": 84.3,
+        "len_b_mean_chars": 1663.3,
+        "len_a_mean_words": 14.5,
+        "len_b_mean_words": 293.6,
+        "n_groups": 287
+      },
+      {
+        "split": "test",
+        "n_raw": 308,
+        "empty_text_a": 0,
+        "empty_text_b": 0,
+        "missing_core_rows": 0,
+        "null_label": 0,
+        "unmapped_label": [],
+        "dup_pairs": 0,
+        "dup_groups": 0,
+        "dup_groups_label_conflict": 0,
+        "len_a_mean_chars": 88.4,
+        "len_b_mean_chars": 1856.3,
+        "len_a_mean_words": 15.3,
+        "len_b_mean_words": 326.3,
+        "n_groups": 56
+      }
+    ],
+    "final_sizes": {
+      "train": 2710,
+      "val": 646,
+      "test": 308
+    },
+    "label_distribution": {
+      "train": {
+        "Clear Reply": 837,
+        "Ambivalent Reply": 1587,
+        "Clear Non-Reply": 286
+      },
+      "val": {
+        "Clear Reply": 190,
+        "Ambivalent Reply": 395,
+        "Clear Non-Reply": 61
+      },
+      "test": {
+        "Clear Reply": 79,
+        "Ambivalent Reply": 206,
+        "Clear Non-Reply": 23
+      }
+    },
+    "group_leakage_check": {
+      "train∩val": 0,
+      "train∩test": 32,
+      "val∩test": 7,
+      "train∩val(问答对)": 0,
+      "train∩test(问答对)": 0,
+      "val∩test(问答对)": 0
+    },
+    "split_sha256": {
+      "train": "501709d18956f9cee17a60cc13906b10d4faeb6478f1128cf970b3174844d531",
+      "val": "2ec9bf5fc52e0ce83bb0300c6f7fa764abea4a87d871ebd5a43b3d08d7275fc0",
+      "test": "2ee93687290fe424861a1bbf961a298cf6be56dfe135b94da6b4813ed12a81f3"
+    }
+  },
+  "length_stat": {
+    "question_words": {
+      "count": 3356.0,
+      "mean": 14.48,
+      "std": 8.76,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 12.0,
+      "75%": 19.0,
+      "max": 80.0
+    },
+    "answer_words": {
+      "count": 3356.0,
+      "mean": 291.59,
+      "std": 299.31,
+      "min": 1.0,
+      "25%": 58.0,
+      "50%": 207.0,
+      "75%": 436.0,
+      "max": 2117.0
+    },
+    "answer_words_by_label": {
+      "Ambivalent Reply": {
+        "count": 1982,
+        "mean": 330.3,
+        "median": 243.5
+      },
+      "Clear Non-Reply": {
+        "count": 347,
+        "mean": 137.93,
+        "median": 42.0
+      },
+      "Clear Reply": {
+        "count": 1027,
+        "mean": 268.81,
+        "median": 193.0
+      }
+    },
+    "answer_over_256_words_ratio": 0.4365
+  },
+  "group_stat": {
+    "n_groups_url": 287,
+    "max_samples_per_group": 101,
+    "median_samples_per_group": 9.0,
+    "n_distinct_titles": 175,
+    "worst_title_collision": {
+      "title": "The President's News Conference",
+      "n_urls": 89,
+      "n_samples": 1600
+    },
+    "president_counts": {
+      "Donald J. Trump": 1282,
+      "Barack Obama": 986,
+      "George W. Bush": 693,
+      "Joseph R. Biden": 395
+    },
+    "label_ratio_by_president": {
+      "Barack Obama": {
+        "Clear Reply": 0.2231,
+        "Ambivalent Reply": 0.6805,
+        "Clear Non-Reply": 0.0963
+      },
+      "Donald J. Trump": {
+        "Clear Reply": 0.3284,
+        "Ambivalent Reply": 0.5554,
+        "Clear Non-Reply": 0.1162
+      },
+      "George W. Bush": {
+        "Clear Reply": 0.3434,
+        "Ambivalent Reply": 0.5671,
+        "Clear Non-Reply": 0.0895
+      },
+      "Joseph R. Biden": {
+        "Clear Reply": 0.3747,
+        "Ambivalent Reply": 0.5215,
+        "Clear Non-Reply": 0.1038
+      }
+    }
+  },
+  "figures": [
+    "/Users/wenjun/Documents/GitHub/nlp-homework/runs/lab-20260920/figures/fig_label_distribution_qevasion.png",
+    "/Users/wenjun/Documents/GitHub/nlp-homework/runs/lab-20260920/figures/fig_length_distribution_qevasion.png",
+    "/Users/wenjun/Documents/GitHub/nlp-homework/runs/lab-20260920/figures/fig_group_distribution_qevasion.png"
+  ]
+}

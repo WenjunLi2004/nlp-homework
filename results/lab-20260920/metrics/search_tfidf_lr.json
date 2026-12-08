@@ -1,0 +1,324 @@
+{
+  "selection_protocol": "fixed_train_val_macro_f1",
+  "trials": [
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 0.5,
+      "val_macro_f1": 0.51997951808561,
+      "val_accuracy": 0.6037151702786377
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 0.5,
+      "val_macro_f1": 0.4942360123281176,
+      "val_accuracy": 0.5619195046439629
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "val_macro_f1": 0.48865158064242736,
+      "val_accuracy": 0.6068111455108359
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "val_macro_f1": 0.4778165222595292,
+      "val_accuracy": 0.5603715170278638
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "val_macro_f1": 0.46979770648112357,
+      "val_accuracy": 0.5557275541795665
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "val_macro_f1": 0.4677381257553008,
+      "val_accuracy": 0.6114551083591331
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "val_macro_f1": 0.38527211901814923,
+      "val_accuracy": 0.6021671826625387
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "val_macro_f1": 0.35942373777425324,
+      "val_accuracy": 0.6362229102167183
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 1.0,
+      "val_macro_f1": 0.3449478097193703,
+      "val_accuracy": 0.6238390092879257
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 1.0,
+      "val_macro_f1": 0.33445270443476033,
+      "val_accuracy": 0.6331269349845201
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 0.5,
+      "val_macro_f1": 0.3253161727042989,
+      "val_accuracy": 0.6222910216718266
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 0.5,
+      "val_macro_f1": 0.3217647776617053,
+      "val_accuracy": 0.6331269349845201
+    }
+  ],
+  "best": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "class_weight": "balanced",
+    "C": 0.5,
+    "val_macro_f1": 0.51997951808561,
+    "val_accuracy": 0.6037151702786377
+  },
+  "vector_dim": 105068,
+  "top_features": {
+    "Clear Reply": [
+      {
+        "feature": "yes",
+        "weight": 1.7995
+      },
+      {
+        "feature": "sep no",
+        "weight": 1.5858
+      },
+      {
+        "feature": "sep yes",
+        "weight": 1.3869
+      },
+      {
+        "feature": "no",
+        "weight": 0.9143
+      },
+      {
+        "feature": "no not",
+        "weight": 0.6194
+      },
+      {
+        "feature": "sep sure",
+        "weight": 0.5289
+      },
+      {
+        "feature": "sep go",
+        "weight": 0.4705
+      },
+      {
+        "feature": "no no",
+        "weight": 0.3833
+      },
+      {
+        "feature": "think they",
+        "weight": 0.3793
+      },
+      {
+        "feature": "troops",
+        "weight": 0.3781
+      },
+      {
+        "feature": "not at",
+        "weight": 0.374
+      },
+      {
+        "feature": "they",
+        "weight": 0.3717
+      },
+      {
+        "feature": "absolutely",
+        "weight": 0.3703
+      },
+      {
+        "feature": "come",
+        "weight": 0.3606
+      },
+      {
+        "feature": "and",
+        "weight": 0.3498
+      }
+    ],
+    "Ambivalent Reply": [
+      {
+        "feature": "and",
+        "weight": 0.5417
+      },
+      {
+        "feature": "this",
+        "weight": 0.394
+      },
+      {
+        "feature": "if you",
+        "weight": 0.3931
+      },
+      {
+        "feature": "great",
+        "weight": 0.3842
+      },
+      {
+        "feature": "of all",
+        "weight": 0.3834
+      },
+      {
+        "feature": "states",
+        "weight": 0.3528
+      },
+      {
+        "feature": "all",
+        "weight": 0.3415
+      },
+      {
+        "feature": "that the",
+        "weight": 0.3391
+      },
+      {
+        "feature": "confidence",
+        "weight": 0.3351
+      },
+      {
+        "feature": "sep okay",
+        "weight": 0.3304
+      },
+      {
+        "feature": "been",
+        "weight": 0.308
+      },
+      {
+        "feature": "leave",
+        "weight": 0.3069
+      },
+      {
+        "feature": "first of",
+        "weight": 0.3069
+      },
+      {
+        "feature": "political",
+        "weight": 0.3047
+      },
+      {
+        "feature": "believe",
+        "weight": 0.3022
+      }
+    ],
+    "Clear Non-Reply": [
+      {
+        "feature": "don know",
+        "weight": 1.672
+      },
+      {
+        "feature": "sep don",
+        "weight": 1.2846
+      },
+      {
+        "feature": "don",
+        "weight": 1.1697
+      },
+      {
+        "feature": "question",
+        "weight": 1.1544
+      },
+      {
+        "feature": "know",
+        "weight": 0.8675
+      },
+      {
+        "feature": "you",
+        "weight": 0.8447
+      },
+      {
+        "feature": "to comment",
+        "weight": 0.7309
+      },
+      {
+        "feature": "comment",
+        "weight": 0.6684
+      },
+      {
+        "feature": "comment on",
+        "weight": 0.6451
+      },
+      {
+        "feature": "you stuffed",
+        "weight": 0.6395
+      },
+      {
+        "feature": "not going",
+        "weight": 0.6374
+      },
+      {
+        "feature": "stuffed",
+        "weight": 0.6204
+      },
+      {
+        "feature": "what",
+        "weight": 0.6099
+      },
+      {
+        "feature": "can hear",
+        "weight": 0.5997
+      },
+      {
+        "feature": "transcript",
+        "weight": 0.5902
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "model": "bert_improved",
+  "split": "test",
+  "accuracy": 0.5746753246753247,
+  "macro_precision": 0.49454621710719265,
+  "macro_recall": 0.5757748199760265,
+  "macro_f1": 0.5176431783132047,
+  "weighted_f1": 0.588715848664194,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.37373737373737376,
+      "recall": 0.46835443037974683,
+      "f1": 0.4157303370786517,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.7440476190476191,
+      "recall": 0.6067961165048543,
+      "f1": 0.6684491978609626,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.36585365853658536,
+      "recall": 0.6521739130434783,
+      "f1": 0.46875,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      37,
+      38,
+      4
+    ],
+    [
+      59,
+      125,
+      22
+    ],
+    [
+      3,
+      5,
+      15
+    ]
+  ],
+  "labels": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "report_text": "                  precision    recall  f1-score   support\n\n     Clear Reply     0.3737    0.4684    0.4157        79\nAmbivalent Reply     0.7440    0.6068    0.6684       206\n Clear Non-Reply     0.3659    0.6522    0.4688        23\n\n        accuracy                         0.5747       308\n       macro avg     0.4945    0.5758    0.5176       308\n    weighted avg     0.6208    0.5747    0.5887       308\n",
+  "meta": {
+    "config": {
+      "model_name": "roberta-base",
+      "max_length": 256,
+      "lr": 2e-05,
+      "epochs": 4,
+      "batch_size": 16,
+      "eval_batch_size": 64,
+      "warmup_ratio": 0.1,
+      "weight_decay": 0.01,
+      "max_grad_norm": 1.0,
+      "dropout": 0.1,
+      "patience": 2,
+      "seed": 42,
+      "amp": true,
+      "class_weighted": true,
+      "head_tail": true,
+      "aux_taxonomy": true,
+      "aux_weight": 0.3,
+      "head_ratio": 0.75,
+      "max_question_tokens": 64,
+      "aux_labels": [
+        "Claims ignorance",
+        "Clarification",
+        "Declining to answer",
+        "Deflection",
+        "Dodging",
+        "Explicit",
+        "General",
+        "Implicit",
+        "Partial/half-answer"
+      ]
+    },
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "fit_rows": 2710,
+    "validation_rows": 646,
+    "selection_protocol": "fixed_train_val_macro_f1",
+    "device": "mps",
+    "best_epoch": 4,
+    "best_val_macro_f1": 0.6159,
+    "train_seconds": 2294.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.6686,
+        "val_macro_f1": 0.5536,
+        "val_accuracy": 0.6316,
+        "elapsed_s": 575.3
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.3817,
+        "val_macro_f1": 0.5555,
+        "val_accuracy": 0.5991,
+        "elapsed_s": 1159.1
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.1589,
+        "val_macro_f1": 0.5561,
+        "val_accuracy": 0.5913,
+        "elapsed_s": 1727.4
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.0151,
+        "val_macro_f1": 0.6159,
+        "val_accuracy": 0.644,
+        "elapsed_s": 2293.6
+      }
+    ],
+    "peak_vram_gib": null,
+    "n_params": 124654860
+  }
+}

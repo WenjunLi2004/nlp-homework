@@ -1,0 +1,52 @@
+{
+  "model": "qnli_tfidf_lr",
+  "split": "test",
+  "accuracy": 0.6136363636363636,
+  "macro_precision": 0.6136450179818067,
+  "macro_recall": 0.6132759784075574,
+  "macro_f1": 0.6131429234877511,
+  "weighted_f1": 0.6133223562690647,
+  "per_class": {
+    "Entailment": {
+      "precision": 0.6137931034482759,
+      "recall": 0.5855263157894737,
+      "f1": 0.5993265993265994,
+      "support": 152
+    },
+    "Not Entailment": {
+      "precision": 0.6134969325153374,
+      "recall": 0.6410256410256411,
+      "f1": 0.6269592476489029,
+      "support": 156
+    }
+  },
+  "confusion_matrix": [
+    [
+      89,
+      63
+    ],
+    [
+      56,
+      100
+    ]
+  ],
+  "labels": [
+    "Entailment",
+    "Not Entailment"
+  ],
+  "report_text": "                precision    recall  f1-score   support\n\n    Entailment     0.6138    0.5855    0.5993       152\nNot Entailment     0.6135    0.6410    0.6270       156\n\n      accuracy                         0.6136       308\n     macro avg     0.6136    0.6133    0.6131       308\n  weighted avg     0.6136    0.6136    0.6133       308\n",
+  "meta": {
+    "config": {
+      "ngram_range": "(1, 1)",
+      "class_weight": "None",
+      "C": "1.0"
+    },
+    "selection_protocol": "fixed_train_val_macro_f1",
+    "val_macro_f1": 0.5529884902739449,
+    "fit_rows": 2758,
+    "validation_rows": 690,
+    "vector_dim": 6420,
+    "search_seconds": 1.08,
+    "fit_seconds": 0.04
+  }
+}

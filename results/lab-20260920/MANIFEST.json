@@ -1,0 +1,32 @@
+{
+  "purpose": "实验报告运行 lab-20260920 中被期末论文引用的结果文件副本（原运行目录在 .gitignore 中，只读未改）",
+  "source": "nlp-homework/runs/lab-20260920（实验报告阶段，Apple M4 MPS，fp32）",
+  "copied_at": "2026-10-13",
+  "sha256": {
+    "metrics/metrics_majority_test.json": "7f906817ee0c30477c7305421e5312e0747be4f19550a2f6781db3565d0f1493",
+    "metrics/metrics_tfidf_lr_test.json": "8392b8ed7aeaff8383cbc1360de02e6400ee3b9ab209eb6c49d83beb82893ed0",
+    "metrics/metrics_sbert_lr_test.json": "851b48a82771e43f6b220948c3dc0a57d0a08d99b4118ce22b4f61625bdb35ab",
+    "metrics/metrics_bert_base_test.json": "9dcdbea643218369a9dac39a85f9dea366e3995968e2ebf09eef8b24d941c2fb",
+    "metrics/metrics_bert_improved_test.json": "609370ba16abe082b807acb4eb8c02ceb14632a04ce8d5b1ab4e842cb5806aad",
+    "metrics/metrics_bert_base_seed2023_test.json": "faedc1989bbe7d8e43a9cb884bd92c417b24b3b744591a0d3b90acf960cbd9f5",
+    "metrics/metrics_bert_base_seed20240101_test.json": "bb9f82c7b60f0f8b2c2d9be3469c409cde75fb462454af0f5b0795bc30849941",
+    "metrics/metrics_bert_improved_seed2023_test.json": "5dc89339885269a281539644c38821dc98b22616bd1cc328d164dbe46f3011ce",
+    "metrics/metrics_bert_improved_seed20240101_test.json": "3e0734ec496b9e47b1962789a3c1bc1360256bb5c7a14de8c73cacbd739028fd",
+    "metrics/metrics_qnli_majority_test.json": "8679de44b09fa04fe17275ff81db8ce775b2b3f4c8deab907d3daa7eeade6a3d",
+    "metrics/metrics_qnli_tfidf_lr_test.json": "7d19971004fa4db1e976f5e1cf466a314e3a0c658a4384aa63097411c348c800",
+    "metrics/metrics_transfer_zeroshot_test.json": "3027a70e4d401acc58e6349183721b2f72f33766d3b212ac8baf5bca8cf46f75",
+    "metrics/metrics_transfer_finetuned_test.json": "49c619ab83907dab11dff701d860aafb71cafcf27b565751e838854824ce9d74",
+    "metrics/multiseed_bert_base.json": "0d97faedca8cd01979a4df05bdef7f3ae05a6b71200ec76305a7fad4a0e43848",
+    "metrics/multiseed_bert_improved.json": "f063d7603dac4cc4d1eb2cab7d368789dfdcc7c26f18168df7377e5dac9f5aee",
+    "metrics/eda_qevasion.json": "28862f51630a9fb73b839e57e4bcbef3c4b660bb0d305a0ca4e348ac8f3ce2ca",
+    "metrics/eda_qnli.json": "0505a8d21c30f49355262aef0a182b8dd0839d86159abee5e04b3a16c756cb69",
+    "metrics/error_by_length.csv": "a52496da7862790ccfc5c784798e1595a7c26319220e2371a641768842f0561b",
+    "metrics/length_group_class_counts.csv": "9ea697cd83c0b834904d47bcd88d03e33ad3e3f5a3ecaae84810354cbd9412b2",
+    "metrics/search_tfidf_lr.json": "905a5f16630bd0769c833b8958efdbcac4d309b0e7df286f5adda712870a349a",
+    "metrics/search_sbert_lr.json": "ed75a249f8b547cb05b8aaa34a36d6f7bd59b39e1c6566b20e9176d83f0a6d66",
+    "final_audit/reproduction.json": "2ea03083ac948ecf71ec3204a591ecc2688214d00234fc15a84e18ec5d4f61da",
+    "report_figures/fig_label_distribution_qevasion.png": "47753e21f0a16d841414b1d9a0d23876e1db7115256a417b6ba9eaec0389cf55",
+    "environment_freeze.txt": "c673557dff13e411d6b3de6888ddad93b1fa8229b589808519c0c793954c6282",
+    "run_status.json": "1ab31c689d1391b432c488aa02bb7d1b12c971bc75c9dad0bcae0d9342d48aaf"
+  }
+}

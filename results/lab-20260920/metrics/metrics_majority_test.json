@@ -1,0 +1,55 @@
+{
+  "model": "majority",
+  "split": "test",
+  "accuracy": 0.6688311688311688,
+  "macro_precision": 0.22294372294372292,
+  "macro_recall": 0.3333333333333333,
+  "macro_f1": 0.26718547341115434,
+  "weighted_f1": 0.5361059174288746,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6688311688311688,
+      "recall": 1.0,
+      "f1": 0.8015564202334631,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      79,
+      0
+    ],
+    [
+      0,
+      206,
+      0
+    ],
+    [
+      0,
+      23,
+      0
+    ]
+  ],
+  "labels": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "report_text": "                  precision    recall  f1-score   support\n\n     Clear Reply     0.0000    0.0000    0.0000        79\nAmbivalent Reply     0.6688    1.0000    0.8016       206\n Clear Non-Reply     0.0000    0.0000    0.0000        23\n\n        accuracy                         0.6688       308\n       macro avg     0.2229    0.3333    0.2672       308\n    weighted avg     0.4473    0.6688    0.5361       308\n",
+  "meta": {
+    "strategy": "most_frequent"
+  }
+}

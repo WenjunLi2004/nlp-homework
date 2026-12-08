@@ -1,0 +1,49 @@
+{
+  "model": "transfer_zeroshot",
+  "split": "test",
+  "accuracy": 0.5422077922077922,
+  "macro_precision": 0.7626262626262627,
+  "macro_recall": 0.5361842105263158,
+  "macro_f1": 0.4118555235038394,
+  "weighted_f1": 0.41545144815774154,
+  "per_class": {
+    "Entailment": {
+      "precision": 1.0,
+      "recall": 0.07236842105263158,
+      "f1": 0.13496932515337423,
+      "support": 152
+    },
+    "Not Entailment": {
+      "precision": 0.5252525252525253,
+      "recall": 1.0,
+      "f1": 0.6887417218543046,
+      "support": 156
+    }
+  },
+  "confusion_matrix": [
+    [
+      11,
+      141
+    ],
+    [
+      0,
+      156
+    ]
+  ],
+  "labels": [
+    "Entailment",
+    "Not Entailment"
+  ],
+  "report_text": "                precision    recall  f1-score   support\n\n    Entailment     1.0000    0.0724    0.1350       152\nNot Entailment     0.5253    1.0000    0.6887       156\n\n      accuracy                         0.5422       308\n     macro avg     0.7626    0.5362    0.4119       308\n  weighted avg     0.7595    0.5422    0.4155       308\n",
+  "meta": {
+    "source_task": "qevasion",
+    "source_checkpoint": "/Users/wenjun/Documents/GitHub/nlp-homework/runs/lab-20260920/cache/bert_improved_qevasion.pt",
+    "label_projection": {
+      "Clear Reply": "Entailment",
+      "Ambivalent Reply": "Not Entailment",
+      "Clear Non-Reply": "Not Entailment"
+    },
+    "trained_on_target": false,
+    "inference_seconds": 3.48
+  }
+}

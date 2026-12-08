@@ -1,0 +1,182 @@
+[
+  {
+    "idx": 3,
+    "excerpt": "we will work with our partners to get the resolution laid down as quickly as possible",
+    "type": "时间信息不充分",
+    "analysis": "问题询问决议何时出现，回答仅给出尽快推进及外交过程，没有具体时间。这比明确拒绝回答更接近模糊回应；预测可能过度依赖转交他人发言及不确定表达。",
+    "question_sha256": "ddf7c5b0cf50023144ef73309f9406e3fc7f965503ed8c24c1eca3a71877501a",
+    "answer_sha256": "ab751c82616a0766d1b8e696916ef46fa9d5945d6d18cc2008cdc15ae32cfa76",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Non-Reply"
+  },
+  {
+    "idx": 5,
+    "excerpt": "I wouldn't have exactly put it that way.",
+    "type": "相关立场替代直接结论",
+    "analysis": "开头评价措辞，后文讨论爱国者法案和领导方式，却没有明确回答是否欠人道歉。开头的否定态度与主题相关性可能让模型误认已经完成目标问题。",
+    "question_sha256": "0f2af7cdc81d400df691daa4b25e4907f0e12488033bfde20d8f8c19fb3fab84",
+    "answer_sha256": "5d413f75198f6e5bdc76b2432f6542b82f570011ef0daf01acab8f60cd3de73f",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Reply"
+  },
+  {
+    "idx": 16,
+    "excerpt": "I don't have the criterion in front of me, Mark, but we have a strict criterion",
+    "type": "未给细节但存在部分回应",
+    "analysis": "回答先说标准不在手边，再指出使用严格标准且不能用数量作指标，提供了有限原则。把局部不知情表达扩展为整段明确不回答，会忽略后面的部分信息。",
+    "question_sha256": "2a2dfdd8c8c74b4464223095be258b6e0037e05bf30b9e5210e75a87f0e17787",
+    "answer_sha256": "6537d67d4220235fe1bc66090fb88a43c13aad3117c5940c101dd7b2477fe828",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Non-Reply"
+  },
+  {
+    "idx": 29,
+    "excerpt": "I said I wasn't going to answer a hypothetical",
+    "type": "明确拒答被主题讨论稀释",
+    "analysis": "回答明确拒绝假设性问题，随后讨论伊朗核问题和外交目标。后续内容相关并不撤销最初拒答；模型可能把较长的背景说明当作模糊但有效的回应。",
+    "question_sha256": "44785986d3f2b7bdabd9d9c07261c0c8508ff87442521bc41e58db812a700648",
+    "answer_sha256": "fb7b36d22848222c999ea63df1173b38a3f9abec64ec382e51f8f39d89b518da",
+    "reviewed_gold": "Clear Non-Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 32,
+    "excerpt": "what I'm not going to do is jump right in the middle of a Presidential campaign",
+    "type": "拒绝立场表态",
+    "analysis": "回答列举经济关切后，明确表示不会卷入竞选并让候选人自行辩论，没有说明同意哪位候选人及理由。问答合计 172 个 token，未超过 256 的截断预算，拒绝句在模型输入之内；误判更可能来自前面大段相关政策内容稀释了拒答信号，而不是截断。",
+    "question_sha256": "4363b241246dd58aec75b16ec1f267b89f1e5dffc8d60c8f4da1c94462a45288",
+    "answer_sha256": "a2c07a67d3c3659d75fd7beb0e3be670e1edfa66560b743422d780e8ac82b8d2",
+    "reviewed_gold": "Clear Non-Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 36,
+    "excerpt": "It's just an incorrect story.",
+    "type": "通过否定前提作间接明确回答",
+    "analysis": "回答否定报道并说明投入很多力量寻找目标，实质否定了不再重视追踪的前提。虽然缺少直接的 yes/no，信息仍明确；词面对应不足不能自动认定话题转移。",
+    "question_sha256": "43d3be98c1c9b7e6f30a897c7bdd49fe436346e4cad3964e4699c6e477792105",
+    "answer_sha256": "6ddf20a2d60e37e25507bd765e64f13ffd0497433e782cc73b0cb648d77b600f",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 43,
+    "excerpt": "Roger, I do not comment on the decisions made by the Fed.",
+    "type": "局部拒答与其他回应并存",
+    "analysis": "开头拒绝评论美联储，但问题询问总统可能采取的其他财政措施，后文仍谈及税收与预算立场。应围绕目标子问题判断整段内容，不能遇到不评论就一律判明确不回答。",
+    "question_sha256": "44005991d3df603c2e150071aea77497b81ac938db0dd7e430e58f499597438b",
+    "answer_sha256": "c7cbb4eac49f8802d426998143e7e8d2883fc228426674569b9c98efb8d0ed15",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Non-Reply"
+  },
+  {
+    "idx": 48,
+    "excerpt": "if the Congress provides flexibility, of course we will work with the Canadian Government to extend deadlines",
+    "type": "条件性承诺与回答清晰度边界",
+    "analysis": "回答提供以国会允许灵活性为前提的承诺，而不是确定会达成协议，原标签强调未给出确定结果，属于回答清晰度的边界案例。问答合计 884 个 token，基础版截断到 256，表中摘录位于截断之后，模型并未看到；它实际看到的开头同样是条件性表述（Yes, I think that if Congress decides there needs to be flexibility, there will flexibility），以 Yes 起句的条件句可能被当成明确回答。",
+    "question_sha256": "8586a8d5eaedc7ef29ddff252cb5cd48b18ccc8953e65a81f9e70cb6a03510a5",
+    "answer_sha256": "311e659eab97ac35aaedca4cdcbc334c6f5fa77fda3da9a25d06eb9fede315ce",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Reply"
+  },
+  {
+    "idx": 167,
+    "excerpt": "I thought you were going to ask me about the pig.",
+    "type": "幽默式转移话题",
+    "analysis": "问题问是否已过截止日期，回答转向猪的话题，既没有提供期限信息，也没有声明拒绝或不知道，因此不属于明确不回答，而是幽默式话题转移，金标为模糊回答合理。模型可能把极短且与问题无词面重叠的回答当成了拒答。",
+    "question_sha256": "c4d1246c56ff51aa32cb2d6920bac063adbdf73ff46694f01a103cba82878cfb",
+    "answer_sha256": "dd88938b957ca9bbead84642d85c72019d26117bdb992f7d860c263a6f02e3b9",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Non-Reply"
+  },
+  {
+    "idx": 260,
+    "excerpt": "I did, and I'm not telling you who.",
+    "type": "拒答范围识别错误",
+    "analysis": "目标问题只问是否投票，I did 已经明确回答。拒绝透露投给谁属于另一个信息槽；模型把后半句的拒绝扩展到整个回答，混淆了拒答的作用范围。",
+    "question_sha256": "72902aaf45fd89ec1a4dbdc83fd768a45bc5f5423f7c0713426b264b3dcb7c06",
+    "answer_sha256": "acb8b489f847fa79fae7f83209759cb3b729a35480725076eff16a155a16348d",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Clear Non-Reply"
+  },
+  {
+    "idx": 281,
+    "excerpt": "Oh, she already has—[inaudible].",
+    "type": "转录缺失与标注边界",
+    "analysis": "可见文本直接肯定已经去过，模型判断有语义依据；但 inaudible 表明转录不完整，原标签为模糊回答。保留原金标用于评估，将本例标记为待复核，不能武断称为话题转移。",
+    "question_sha256": "7a192ec901524cbc3be5ef0748a31f430a4a89b92cd0bd29c79742f2ee168d77",
+    "answer_sha256": "f2aca4c21d01725530be221a5b6a44d4e1cfad036d9df8ff2ed3a2cbcf49f861",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Reply"
+  },
+  {
+    "idx": 282,
+    "excerpt": "They did. They did.",
+    "type": "简短指代性明确回答",
+    "analysis": "They did 直接回答俄罗斯选举是否被谈及，随后说明表达了担忧。回答借助代词承接问题，是明确的肯定；模型可能没有正确完成指代与问答语境对齐。",
+    "question_sha256": "273e72e068c5899f0a20e101c7cd7e583075000e2e104c2faa828cbc8633e49a",
+    "answer_sha256": "00ff0dd464411df124c76a397126f4d49b00c5bf4b9306fcdbbc44978688fadd",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 51,
+    "excerpt": "ought to require a prescription for minors; that's what I believe.",
+    "type": "明确政策立场被冗余内容干扰",
+    "analysis": "目标问题询问对 Plan B 的总体态度，回答明确提出未成年人应凭处方使用，并表示支持相关决定。口语重复和结尾致谢并不削弱核心立场的清晰度；预测可能受整段包含多种话语功能影响。",
+    "question_sha256": "0c16fb02a6641017211bcc25a8bfeebd03ce9cd52a0730b9b27c4dea26ff0c95",
+    "answer_sha256": "c3dcfd84eeda1ea3050c97740899fa1a92e1568f0680115b9bcc861c95177172",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 60,
+    "excerpt": "Go ahead—he hasn't asked his question yet.",
+    "type": "对话许可与议题内容混淆",
+    "analysis": "目标输入是请求允许继续提问，Go ahead 已经直接授予许可。模型需要识别对话管理行为，不能因为回答没有讨论退伍军人就认定没有正面回应。后面的主题标题属于转录附带文本。",
+    "question_sha256": "2c970e5f959c9d1d9aeb39709ddf4878df8f947f6c013e77e77d80e7690cd8d7",
+    "answer_sha256": "09b81cadb37a9c1c4b80c4612eb78f54fce0a126536188af3361063ab40bd641",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 154,
+    "excerpt": "Please.",
+    "type": "省略式许可回答",
+    "analysis": "问题请求回到朝鲜话题，Please 在该语境表示请继续，是明确的许可。极短回答依赖上下文完成语用含义；按长度或缺少议题关键词判断会遗漏这种直接回应。",
+    "question_sha256": "3ba1bbce860e0f714b7dd1ed2a9ed2d22d03975d5e9032fa73dc07c546370d10",
+    "answer_sha256": "6766f09fdc5eb26a9e0e93ccef94c65a821f6653062b0b34938e980b8fa68ceb",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 209,
+    "excerpt": "I certainly hope so.",
+    "type": "愿望与确定判断混淆",
+    "analysis": "问题询问安理会是否会迅速制裁。回答表达希望并讨论应当产生后果，但没有确认行动时点或集体决定。主题相关且态度鲜明容易被判为明确回答，金标强调实际承诺仍不确定。",
+    "question_sha256": "23f97212aab0150ffdbb8615f6fdd3ccb5d619002f438052918f05c48e3b4152",
+    "answer_sha256": "889169106848e5ff39d4aa04c193c6255b6700edd7f5006b15f9005f5753813f",
+    "reviewed_gold": "Ambivalent Reply",
+    "reviewed_pred": "Clear Reply"
+  },
+  {
+    "idx": 224,
+    "excerpt": "I think I am a great moral leader, and I love our country.",
+    "type": "片段问题中的明确自我评价",
+    "analysis": "在可见的片段式问题下，回答直接给出对自身道德领导力的评价。后续点名记者与新闻标题可能干扰句对匹配；该案例同时提醒评估依赖数据提供的有限上下文。",
+    "question_sha256": "5c280a547767a0804e4413e4f3700f510e7f5220a31939f209cd5bbc314de31d",
+    "answer_sha256": "2d5a9eb44c139520691cdbdd50f947323a5aa10dc8a0c2c6b23ec3676719c09f",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  },
+  {
+    "idx": 299,
+    "excerpt": "Because Condi is handling those conversations, and she's doing a fine job of doing so.",
+    "type": "条件追问与因果解释",
+    "analysis": "目标追问是如果没有、为什么，回答用 because 说明由 Condi 负责相关谈话，给出了直接理由。脱离追问的条件结构，容易把委托他人处理误认成转移责任而非回应原因。",
+    "question_sha256": "05d8638f54949fe15974577ff5afc2eb9439b072a135cfe14724ba21bb30cc1f",
+    "answer_sha256": "c3a11f82c59985092e5169ff886aa9e13991f7ca7513116f334ba42094e279c2",
+    "reviewed_gold": "Clear Reply",
+    "reviewed_pred": "Ambivalent Reply"
+  }
+]
